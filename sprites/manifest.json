@@ -1,0 +1,2568 @@
+{
+  "project": "SPIN CYCLE",
+  "version": "1.2",
+  "author": "Maya (Sprites)",
+  "coordinate_system": "pixels, origin top-left of sheet; frames are untrimmed rectangles; pivot normalized [x,y]",
+  "filtering": "nearest-neighbour only",
+  "reference_viewport": {
+    "iphone_portrait": [
+      1170,
+      2535
+    ],
+    "aspect": "9:19.5",
+    "bands": {
+      "top_environment": [
+        0.0,
+        0.25
+      ],
+      "swipe_prompt": [
+        0.25,
+        0.45
+      ],
+      "tabletop_swipe_pad": [
+        0.45,
+        1.0
+      ]
+    },
+    "ipad": "portrait 3:4 / landscape 4:3: scale by height, extend tabletop horizontally"
+  },
+  "backgrounds": {
+    "tabletop": {
+      "image": "tabletop-bg.png",
+      "size": [
+        1170,
+        2535
+      ],
+      "includes": [
+        "cinderblock wall band (top ~17%)",
+        "bolts",
+        "weld seams",
+        "chalk fold guides",
+        "wrist tether/collar cable at bottom edge"
+      ]
+    }
+  },
+  "palette": {
+    "json": "palette.json",
+    "swatches": "palette-swatches.png",
+    "guide": "palette-guide.md"
+  },
+  "previews": {
+    "contact_sheet": "preview-contact-sheet.png",
+    "iphone_mockup": "preview-mockup-iphone.png",
+    "v12_additions": "preview-v12-additions.png"
+  },
+  "overlays_v12": {
+    "shift_wear_2": {
+      "image": "overlay-shift_wear_2.png",
+      "size": [
+        1170,
+        2535
+      ],
+      "transparent": true,
+      "blend": "normal alpha blend",
+      "note": "Shift 2 (cumulative): fresh rust streaks along table edges, faint tally scratches near the upper-left bolt, subtle steel scuffs + oil smudges."
+    },
+    "shift_wear_3": {
+      "image": "overlay-shift_wear_3.png",
+      "size": [
+        1170,
+        2535
+      ],
+      "transparent": true,
+      "blend": "normal alpha blend",
+      "note": "Shift 3 (cumulative, includes S2): hairline crack in upper-right CRT glass, damp stain near chute lip, rust creeping around bolts, slight tether glint."
+    },
+    "shift_wear_4": {
+      "image": "overlay-shift_wear_4.png",
+      "size": [
+        1170,
+        2535
+      ],
+      "transparent": true,
+      "blend": "normal alpha blend",
+      "note": "Shift 4 (cumulative, includes S3): smudged dark handprint on frosted window glass, heavier tether wear, deeper rust/smudges, blood flecks, smudged chalk guides, edge grime."
+    },
+    "shift_wear_5": {
+      "image": "overlay-shift_wear_5.png",
+      "size": [
+        1170,
+        2535
+      ],
+      "transparent": true,
+      "blend": "normal alpha blend",
+      "note": "Shift 5 (cumulative, includes S4): spiderwebbed upper-right CRT corner crack, dried blood-speckled table edges + smears, harsher lamp decay (top-right), scratched tally marks, strained/vibrating tether highlight."
+    },
+    "strike2_tension": {
+      "image": "overlay-strike2_tension.png",
+      "size": [
+        1170,
+        2535
+      ],
+      "transparent": true,
+      "blend": "normal alpha blend",
+      "note": "2 strikes (critical): harsh crimson-edged vignette + bottom collar/tether strain highlight. Layer above tension vignette; pulse/jitter via engine."
+    },
+    "alignment": {
+      "reference": "Positions from preview-mockup-iphone.png on 1170x2535 (top=150 safe area).",
+      "crt_frame_top_left": [
+        150,
+        480
+      ],
+      "crt_scale": 1.2,
+      "crt_screen_rect": [
+        [
+          181,
+          509
+        ],
+        [
+          503,
+          691
+        ]
+      ],
+      "window_frame_top_left": [
+        375,
+        150
+      ],
+      "window_scale": 1.2,
+      "window_glass_rect": [
+        [
+          405,
+          181
+        ],
+        [
+          804,
+          426
+        ]
+      ],
+      "chute_top_left": [
+        24,
+        160
+      ],
+      "chute_scale": 1.25,
+      "note": "CRT crack / window handprint are drawn for these placements and clipped to the glass rects. If the runtime moves/scales the CRT or window, composite those details relative to the prop instead, or accept small offsets."
+    }
+  },
+  "layering_order": [
+    "tabletop-bg",
+    "lighting overlay (cone/flicker/blackout)",
+    "chute / window / lamp",
+    "CRT + strike bulbs",
+    "intake bin + completed basket",
+    "active garment",
+    "swipe prompt bar + timer bar",
+    "latch + pull-chain buttons",
+    "tension vignette / red alarm",
+    "crt scanlines",
+    "jumpscare"
+  ],
+  "layering_order_v12": {
+    "shift_wear": "tabletop-bg -> lighting overlay -> chute / window / lamp / CRT -> overlay-shift_wear_N (so CRT crack + window handprint sit on the glass) -> bins -> garment -> HUD -> strike/tension overlays -> strike2_tension -> crt scanlines",
+    "strike_ladder": "0 strikes: shift wear only; 1 strike: engine-side faint red CRT scanline tint + bezel LED (no new sprite); 2 strikes: + overlay-strike2_tension",
+    "vfx": "fold_snap + lint_puff above the active garment on clean folds; grime_burst on errors; touch-trail stamps drawn on the swipe pad under the thumb"
+  },
+  "recommended_layout_iphone_px": {
+    "note": "Positions used in preview-mockup-iphone.png, top-left of each sprite on the 1170x2535 canvas.",
+    "chute": [
+      24,
+      160
+    ],
+    "window_center_x": 605,
+    "lamp_top_right": "right edge - 10",
+    "crt": [
+      150,
+      480
+    ],
+    "swipe_bar_y": 760,
+    "garment_center": [
+      585,
+      1870
+    ]
+  },
+  "sheets": {
+    "garments": {
+      "image": "garments-sheet.png",
+      "manifest": "garments-sheet.json",
+      "size": [
+        768,
+        1024
+      ],
+      "frame_size": [
+        128,
+        128
+      ],
+      "frames": {
+        "tshirt/unfolded": {
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "tshirt",
+          "state": "unfolded",
+          "fold_steps": 3
+        },
+        "tshirt/fold_1": {
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "tshirt",
+          "state": "fold_1",
+          "fold_steps": 3
+        },
+        "tshirt/fold_2": {
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "tshirt",
+          "state": "fold_2",
+          "fold_steps": 3
+        },
+        "tshirt/fold_3": {
+          "x": 384,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "tshirt",
+          "state": "fold_3",
+          "fold_steps": 3
+        },
+        "tshirt/folded_crisp": {
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "tshirt",
+          "state": "folded_crisp",
+          "fold_steps": 3
+        },
+        "tshirt/crumpled_failed": {
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "tshirt",
+          "state": "crumpled_failed",
+          "fold_steps": 3
+        },
+        "towel/unfolded": {
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "towel",
+          "state": "unfolded",
+          "fold_steps": 3
+        },
+        "towel/fold_1": {
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "towel",
+          "state": "fold_1",
+          "fold_steps": 3
+        },
+        "towel/fold_2": {
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "towel",
+          "state": "fold_2",
+          "fold_steps": 3
+        },
+        "towel/fold_3": {
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "towel",
+          "state": "fold_3",
+          "fold_steps": 3
+        },
+        "towel/folded_crisp": {
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "towel",
+          "state": "folded_crisp",
+          "fold_steps": 3
+        },
+        "towel/crumpled_failed": {
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "towel",
+          "state": "crumpled_failed",
+          "fold_steps": 3
+        },
+        "work_shirt/unfolded": {
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_shirt",
+          "state": "unfolded",
+          "fold_steps": 4
+        },
+        "work_shirt/fold_1": {
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_shirt",
+          "state": "fold_1",
+          "fold_steps": 4
+        },
+        "work_shirt/fold_2": {
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_shirt",
+          "state": "fold_2",
+          "fold_steps": 4
+        },
+        "work_shirt/fold_3": {
+          "x": 384,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_shirt",
+          "state": "fold_3",
+          "fold_steps": 4
+        },
+        "work_shirt/folded_crisp": {
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_shirt",
+          "state": "folded_crisp",
+          "fold_steps": 4
+        },
+        "work_shirt/crumpled_failed": {
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_shirt",
+          "state": "crumpled_failed",
+          "fold_steps": 4
+        },
+        "work_pants/unfolded": {
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_pants",
+          "state": "unfolded",
+          "fold_steps": 4
+        },
+        "work_pants/fold_1": {
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_pants",
+          "state": "fold_1",
+          "fold_steps": 4
+        },
+        "work_pants/fold_2": {
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_pants",
+          "state": "fold_2",
+          "fold_steps": 4
+        },
+        "work_pants/fold_3": {
+          "x": 384,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_pants",
+          "state": "fold_3",
+          "fold_steps": 4
+        },
+        "work_pants/folded_crisp": {
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_pants",
+          "state": "folded_crisp",
+          "fold_steps": 4
+        },
+        "work_pants/crumpled_failed": {
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "work_pants",
+          "state": "crumpled_failed",
+          "fold_steps": 4
+        },
+        "hospital_gown/unfolded": {
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "hospital_gown",
+          "state": "unfolded",
+          "fold_steps": 4
+        },
+        "hospital_gown/fold_1": {
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "hospital_gown",
+          "state": "fold_1",
+          "fold_steps": 4
+        },
+        "hospital_gown/fold_2": {
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "hospital_gown",
+          "state": "fold_2",
+          "fold_steps": 4
+        },
+        "hospital_gown/fold_3": {
+          "x": 384,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "hospital_gown",
+          "state": "fold_3",
+          "fold_steps": 4
+        },
+        "hospital_gown/folded_crisp": {
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "hospital_gown",
+          "state": "folded_crisp",
+          "fold_steps": 4
+        },
+        "hospital_gown/crumpled_failed": {
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "hospital_gown",
+          "state": "crumpled_failed",
+          "fold_steps": 4
+        },
+        "apron/unfolded": {
+          "x": 0,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "apron",
+          "state": "unfolded",
+          "fold_steps": 5
+        },
+        "apron/fold_1": {
+          "x": 128,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "apron",
+          "state": "fold_1",
+          "fold_steps": 5
+        },
+        "apron/fold_2": {
+          "x": 256,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "apron",
+          "state": "fold_2",
+          "fold_steps": 5
+        },
+        "apron/fold_3": {
+          "x": 384,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "apron",
+          "state": "fold_3",
+          "fold_steps": 5
+        },
+        "apron/folded_crisp": {
+          "x": 512,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "apron",
+          "state": "folded_crisp",
+          "fold_steps": 5
+        },
+        "apron/crumpled_failed": {
+          "x": 640,
+          "y": 640,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "apron",
+          "state": "crumpled_failed",
+          "fold_steps": 5
+        },
+        "biohazard_rag/unfolded": {
+          "x": 0,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "biohazard_rag",
+          "state": "unfolded",
+          "fold_steps": 0
+        },
+        "biohazard_rag/fold_1": {
+          "x": 128,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "biohazard_rag",
+          "state": "fold_1",
+          "fold_steps": 0
+        },
+        "biohazard_rag/fold_2": {
+          "x": 256,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "biohazard_rag",
+          "state": "fold_2",
+          "fold_steps": 0
+        },
+        "biohazard_rag/fold_3": {
+          "x": 384,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "biohazard_rag",
+          "state": "fold_3",
+          "fold_steps": 0
+        },
+        "biohazard_rag/folded_crisp": {
+          "x": 512,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "biohazard_rag",
+          "state": "folded_crisp",
+          "fold_steps": 0
+        },
+        "biohazard_rag/crumpled_failed": {
+          "x": 640,
+          "y": 768,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "biohazard_rag",
+          "state": "crumpled_failed",
+          "fold_steps": 0
+        },
+        "security_uniform/unfolded": {
+          "x": 0,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "security_uniform",
+          "state": "unfolded",
+          "fold_steps": 4
+        },
+        "security_uniform/fold_1": {
+          "x": 128,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "security_uniform",
+          "state": "fold_1",
+          "fold_steps": 4
+        },
+        "security_uniform/fold_2": {
+          "x": 256,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "security_uniform",
+          "state": "fold_2",
+          "fold_steps": 4
+        },
+        "security_uniform/fold_3": {
+          "x": 384,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "security_uniform",
+          "state": "fold_3",
+          "fold_steps": 4
+        },
+        "security_uniform/folded_crisp": {
+          "x": 512,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "security_uniform",
+          "state": "folded_crisp",
+          "fold_steps": 4
+        },
+        "security_uniform/crumpled_failed": {
+          "x": 640,
+          "y": 896,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "garment": "security_uniform",
+          "state": "crumpled_failed",
+          "fold_steps": 4
+        }
+      },
+      "animations": {
+        "tshirt_fold": {
+          "frames": [
+            "tshirt/unfolded",
+            "tshirt/fold_1",
+            "tshirt/fold_2",
+            "tshirt/fold_3",
+            "tshirt/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "towel_fold": {
+          "frames": [
+            "towel/unfolded",
+            "towel/fold_1",
+            "towel/fold_2",
+            "towel/fold_3",
+            "towel/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "work_shirt_fold": {
+          "frames": [
+            "work_shirt/unfolded",
+            "work_shirt/fold_1",
+            "work_shirt/fold_2",
+            "work_shirt/fold_3",
+            "work_shirt/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "work_pants_fold": {
+          "frames": [
+            "work_pants/unfolded",
+            "work_pants/fold_1",
+            "work_pants/fold_2",
+            "work_pants/fold_3",
+            "work_pants/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "hospital_gown_fold": {
+          "frames": [
+            "hospital_gown/unfolded",
+            "hospital_gown/fold_1",
+            "hospital_gown/fold_2",
+            "hospital_gown/fold_3",
+            "hospital_gown/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "apron_fold": {
+          "frames": [
+            "apron/unfolded",
+            "apron/fold_1",
+            "apron/fold_2",
+            "apron/fold_3",
+            "apron/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "biohazard_rag_fold": {
+          "frames": [
+            "biohazard_rag/unfolded",
+            "biohazard_rag/fold_1",
+            "biohazard_rag/fold_2",
+            "biohazard_rag/fold_3",
+            "biohazard_rag/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "security_uniform_fold": {
+          "frames": [
+            "security_uniform/unfolded",
+            "security_uniform/fold_1",
+            "security_uniform/fold_2",
+            "security_uniform/fold_3",
+            "security_uniform/folded_crisp"
+          ],
+          "fps": 12,
+          "loop": false
+        },
+        "tshirt_fail": {
+          "frames": [
+            "tshirt/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "towel_fail": {
+          "frames": [
+            "towel/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "work_shirt_fail": {
+          "frames": [
+            "work_shirt/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "work_pants_fail": {
+          "frames": [
+            "work_pants/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "hospital_gown_fail": {
+          "frames": [
+            "hospital_gown/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "apron_fail": {
+          "frames": [
+            "apron/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "biohazard_rag_fail": {
+          "frames": [
+            "biohazard_rag/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "security_uniform_fail": {
+          "frames": [
+            "security_uniform/crumpled_failed"
+          ],
+          "fps": 1,
+          "loop": false
+        },
+        "biohazard_rag_pulse": {
+          "frames": [
+            "biohazard_rag/unfolded",
+            "biohazard_rag/fold_1"
+          ],
+          "fps": 3,
+          "loop": true,
+          "note": "alternate + engine tint pulse to suggest pulsing stain"
+        }
+      },
+      "garments": {
+        "tshirt": {
+          "name": "Grimy T-Shirt",
+          "fold_steps": 3,
+          "reject_only": false,
+          "narrative_relic": false,
+          "category": "foldable",
+          "note": "3-step fold; unused intermediate fold states may be skipped"
+        },
+        "towel": {
+          "name": "Industrial Towel",
+          "fold_steps": 3,
+          "reject_only": false,
+          "narrative_relic": false,
+          "category": "foldable",
+          "note": "3-step fold; unused intermediate fold states may be skipped"
+        },
+        "work_shirt": {
+          "name": "Stained Work Shirt",
+          "fold_steps": 4,
+          "reject_only": false,
+          "narrative_relic": false,
+          "category": "foldable",
+          "note": "4-step fold; unused intermediate fold states may be skipped"
+        },
+        "work_pants": {
+          "name": "Heavy Work Pants",
+          "fold_steps": 4,
+          "reject_only": false,
+          "narrative_relic": false,
+          "category": "foldable",
+          "note": "4-step fold; unused intermediate fold states may be skipped"
+        },
+        "hospital_gown": {
+          "name": "Numbered Hospital Gown",
+          "fold_steps": 4,
+          "reject_only": true,
+          "narrative_relic": true,
+          "category": "narrative_relic",
+          "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota. Narrative Relic; fold states are mistake-feedback only if a player tries to fold it."
+        },
+        "apron": {
+          "name": "Blood-Speckled Factory/Butcher Apron",
+          "fold_steps": 5,
+          "reject_only": true,
+          "narrative_relic": true,
+          "category": "narrative_relic",
+          "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota. Narrative Relic; fold states are mistake-feedback only if a player tries to fold it."
+        },
+        "biohazard_rag": {
+          "name": "Contaminated / Biohazard Rag",
+          "fold_steps": 0,
+          "reject_only": true,
+          "narrative_relic": false,
+          "category": "contaminated",
+          "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota."
+        },
+        "security_uniform": {
+          "name": "Torn Security Uniform",
+          "fold_steps": 4,
+          "reject_only": true,
+          "narrative_relic": true,
+          "category": "narrative_relic",
+          "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota. Narrative Relic; fold states are mistake-feedback only if a player tries to fold it."
+        }
+      },
+      "transparent": true
+    },
+    "environment_props": {
+      "image": "environment-props-sheet.png",
+      "manifest": "environment-props-sheet.json",
+      "size": [
+        2048,
+        1392
+      ],
+      "frames": {
+        "chute/closed_flap": {
+          "x": 8,
+          "y": 8,
+          "w": 256,
+          "h": 224,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute/rattling_ajar": {
+          "x": 272,
+          "y": 8,
+          "w": 256,
+          "h": 224,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute/open_dark_mouth": {
+          "x": 536,
+          "y": 8,
+          "w": 256,
+          "h": 224,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute/crawler_eyes": {
+          "x": 800,
+          "y": 8,
+          "w": 256,
+          "h": 224,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute/crawler_claws": {
+          "x": 1064,
+          "y": 8,
+          "w": 256,
+          "h": 224,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute/crawler_emerging": {
+          "x": 1328,
+          "y": 8,
+          "w": 256,
+          "h": 224,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "window/empty": {
+          "x": 1592,
+          "y": 8,
+          "w": 384,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "window/distant_shadow": {
+          "x": 8,
+          "y": 272,
+          "w": 384,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "window/hands_on_glass": {
+          "x": 400,
+          "y": 272,
+          "w": 384,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "window/red_inspection_bulb_on": {
+          "x": 792,
+          "y": 272,
+          "w": 384,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "lamp/lamp_lit": {
+          "x": 1184,
+          "y": 272,
+          "w": 192,
+          "h": 288,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "lamp/lamp_flicker": {
+          "x": 1384,
+          "y": 272,
+          "w": 192,
+          "h": 288,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "lamp/lamp_off": {
+          "x": 1584,
+          "y": 272,
+          "w": 192,
+          "h": 288,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "lamp/pull_chain_up": {
+          "x": 1784,
+          "y": 272,
+          "w": 192,
+          "h": 288,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "lamp/pull_chain_down": {
+          "x": 8,
+          "y": 568,
+          "w": 192,
+          "h": 288,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/blank": {
+          "x": 208,
+          "y": 568,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/normal": {
+          "x": 536,
+          "y": 568,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/glitch_1": {
+          "x": 864,
+          "y": 568,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/glitch_2": {
+          "x": 1192,
+          "y": 568,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/glitch_3": {
+          "x": 1520,
+          "y": 568,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/overlay_scanlines_glass": {
+          "x": 8,
+          "y": 864,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/overlay_glitch_1": {
+          "x": 336,
+          "y": 864,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/overlay_glitch_2": {
+          "x": 664,
+          "y": 864,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "crt/overlay_glitch_3": {
+          "x": 992,
+          "y": 864,
+          "w": 320,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "strike_bulb/unlit": {
+          "x": 1320,
+          "y": 864,
+          "w": 64,
+          "h": 64,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "strike_bulb/glowing_red": {
+          "x": 1392,
+          "y": 864,
+          "w": 64,
+          "h": 64,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "strike_bulb/blown": {
+          "x": 1464,
+          "y": 864,
+          "w": 64,
+          "h": 64,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "intake_bin/empty": {
+          "x": 1536,
+          "y": 864,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "intake_bin/low": {
+          "x": 1768,
+          "y": 864,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "intake_bin/medium": {
+          "x": 8,
+          "y": 1128,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "intake_bin/full": {
+          "x": 240,
+          "y": 1128,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "completed_basket/empty": {
+          "x": 472,
+          "y": 1128,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "completed_basket/low": {
+          "x": 704,
+          "y": 1128,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "completed_basket/medium": {
+          "x": 936,
+          "y": 1128,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "completed_basket/full": {
+          "x": 1168,
+          "y": 1128,
+          "w": 224,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "animations": {
+        "chute_rattle": {
+          "frames": [
+            "chute/closed_flap",
+            "chute/rattling_ajar"
+          ],
+          "fps": 10,
+          "loop": true
+        },
+        "chute_crawler_escalate": {
+          "frames": [
+            "chute/open_dark_mouth",
+            "chute/crawler_eyes",
+            "chute/crawler_claws",
+            "chute/crawler_emerging"
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "lamp_flicker": {
+          "frames": [
+            "lamp/lamp_lit",
+            "lamp/lamp_flicker",
+            "lamp/lamp_off",
+            "lamp/lamp_flicker"
+          ],
+          "fps": 12,
+          "loop": true
+        },
+        "crt_glitch": {
+          "frames": [
+            "crt/normal",
+            "crt/glitch_1",
+            "crt/normal",
+            "crt/glitch_2",
+            "crt/glitch_3",
+            "crt/normal"
+          ],
+          "fps": 14,
+          "loop": false
+        },
+        "strike_bulb_blow": {
+          "frames": [
+            "strike_bulb/glowing_red",
+            "strike_bulb/blown"
+          ],
+          "fps": 6,
+          "loop": false
+        }
+      },
+      "notes": {
+        "crt": "Use crt/blank as base, draw live Shift Clock / Quota / rule cards inside safe rect [36,32,284,168] (screen aperture [26,24,294,176]), then composite crt/overlay_scanlines_glass and optional crt/overlay_glitch_1..3 on top.",
+        "strike_bulb": "Overlay on the 3 sockets in the CRT lower panel (crt frames are drawn with empty sockets). Socket centers in crt frame: (110,212), (154,212), (198,212); bulb pivot center.",
+        "lamp": "pull_chain_up / pull_chain_down are full lamp frames with chain at rest / pulled; swap while finger holds the chain.",
+        "intake_bin": "full = 4 garments, shows red OVERFLOW band (warning that a 5th drop = overflow strike).",
+        "completed_basket": "full = stack rising above rim."
+      },
+      "transparent": true
+    },
+    "lighting_overlays": {
+      "image": "lighting-overlays-sheet.png",
+      "manifest": "lighting-overlays-sheet.json",
+      "size": [
+        1202,
+        1714
+      ],
+      "frames": {
+        "light_cone_lit": {
+          "x": 8,
+          "y": 8,
+          "w": 390,
+          "h": 845,
+          "full_res_file": "overlay-light_cone_lit.png",
+          "full_res_size": [
+            1170,
+            2535
+          ],
+          "blend_note": "additive/screen blend, alpha<=92"
+        },
+        "light_flicker": {
+          "x": 406,
+          "y": 8,
+          "w": 390,
+          "h": 845,
+          "full_res_file": "overlay-light_flicker.png",
+          "full_res_size": [
+            1170,
+            2535
+          ],
+          "blend_note": "normal blend; alternate with light_cone_lit at 10-14 fps during FLICKER"
+        },
+        "blackout_85": {
+          "x": 804,
+          "y": 8,
+          "w": 390,
+          "h": 845,
+          "full_res_file": "overlay-blackout_85.png",
+          "full_res_size": [
+            1170,
+            2535
+          ],
+          "blend_note": "normal blend; dims table ~85% (alpha 217), faint residual near lamp"
+        },
+        "crt_scanlines": {
+          "x": 8,
+          "y": 861,
+          "w": 390,
+          "h": 845,
+          "full_res_file": "overlay-crt_scanlines.png",
+          "full_res_size": [
+            1170,
+            2535
+          ],
+          "blend_note": "multiply/normal blend over whole viewport"
+        },
+        "vignette_tension": {
+          "x": 406,
+          "y": 861,
+          "w": 390,
+          "h": 845,
+          "full_res_file": "overlay-vignette_tension.png",
+          "full_res_size": [
+            1170,
+            2535
+          ],
+          "blend_note": "normal blend; raise opacity with trap tension"
+        },
+        "red_alarm_strobe": {
+          "x": 804,
+          "y": 861,
+          "w": 390,
+          "h": 845,
+          "full_res_file": "overlay-red_alarm_strobe.png",
+          "full_res_size": [
+            1170,
+            2535
+          ],
+          "blend_note": "additive/normal; pulse alpha during strikes / execution"
+        }
+      },
+      "note": "Sheet holds 1/3-scale thumbnails; use the full-res overlay-*.png files in game (1170x2535, iPhone 9:19.5). Scale/crop to cover iPad 3:4 and 4:3.",
+      "lamp_origin_full_res": [
+        936,
+        304
+      ],
+      "transparent": true
+    },
+    "hud_controls": {
+      "image": "hud-controls-sheet.png",
+      "manifest": "hud-controls-sheet.json",
+      "size": [
+        1280,
+        1096
+      ],
+      "frames": {
+        "arrow_up/pending": {
+          "x": 8,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_down/pending": {
+          "x": 144,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_left/pending": {
+          "x": 280,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_right/pending": {
+          "x": 416,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_up/active_next": {
+          "x": 552,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_down/active_next": {
+          "x": 688,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_left/active_next": {
+          "x": 824,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_right/active_next": {
+          "x": 960,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_up/completed": {
+          "x": 1096,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_down/completed": {
+          "x": 8,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_left/completed": {
+          "x": 144,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_right/completed": {
+          "x": 280,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_up/error": {
+          "x": 416,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_down/error": {
+          "x": 552,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_left/error": {
+          "x": 688,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_right/error": {
+          "x": 824,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_up/reverse_trap": {
+          "x": 960,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_down/reverse_trap": {
+          "x": 1096,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_left/reverse_trap": {
+          "x": 8,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "arrow_right/reverse_trap": {
+          "x": 144,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_up/pending": {
+          "x": 280,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_down/pending": {
+          "x": 416,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_left/pending": {
+          "x": 552,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_right/pending": {
+          "x": 688,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_up/active_next": {
+          "x": 824,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_down/active_next": {
+          "x": 960,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_left/active_next": {
+          "x": 1096,
+          "y": 280,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_right/active_next": {
+          "x": 8,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_up/completed": {
+          "x": 144,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_down/completed": {
+          "x": 280,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_left/completed": {
+          "x": 416,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_right/completed": {
+          "x": 552,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_up/error": {
+          "x": 688,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_down/error": {
+          "x": 824,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_left/error": {
+          "x": 960,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_right/error": {
+          "x": 1096,
+          "y": 416,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_up/reverse_trap": {
+          "x": 8,
+          "y": 552,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_down/reverse_trap": {
+          "x": 144,
+          "y": 552,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_left/reverse_trap": {
+          "x": 280,
+          "y": 552,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "double_right/reverse_trap": {
+          "x": 416,
+          "y": 552,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute_latch/ready": {
+          "x": 552,
+          "y": 552,
+          "w": 192,
+          "h": 192,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute_latch/held_shut": {
+          "x": 752,
+          "y": 552,
+          "w": 192,
+          "h": 192,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "chute_latch/jammed": {
+          "x": 952,
+          "y": 552,
+          "w": 192,
+          "h": 192,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "pull_chain_icon/on": {
+          "x": 8,
+          "y": 752,
+          "w": 128,
+          "h": 192,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "pull_chain_icon/off": {
+          "x": 144,
+          "y": 752,
+          "w": 128,
+          "h": 192,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "timer_bar/frame": {
+          "x": 280,
+          "y": 752,
+          "w": 640,
+          "h": 40,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "timer_bar/fill_amber": {
+          "x": 8,
+          "y": 952,
+          "w": 640,
+          "h": 40,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "timer_bar/fill_red": {
+          "x": 8,
+          "y": 1000,
+          "w": 640,
+          "h": 40,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "timer_bar/fill_green": {
+          "x": 8,
+          "y": 1048,
+          "w": 640,
+          "h": 40,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "animations": {
+        "active_pulse": {
+          "note": "engine-side: scale 1.0->1.08 and glow alpha pulse at ~2 Hz on the active_next arrow",
+          "fps": 0
+        },
+        "error_shake": {
+          "note": "engine-side: swap to error state + horizontal shake 6px for 180ms",
+          "fps": 0
+        }
+      },
+      "notes": {
+        "reverse_trap": "Shown pointing in the displayed direction; player must swipe the OPPOSITE direction. Silhouette is jagged with notched sides and a split swallowtail plus skull badge, so it is distinguishable from normal arrows without colour.",
+        "pending": "Hollow/outline stencil (unfilled) so pending vs completed differs by fill as well as colour.",
+        "completed": "Solid filled green.",
+        "double": "Double-chevron heavy-fabric step: two rapid swipes in that direction. reverse_trap variants of double are included for combined modifiers.",
+        "timer_bar": "Draw fill clipped/scaled horizontally inside frame inset (8px).",
+        "touch_targets": "Latch and pull-chain icons are >= 48pt; recommend rendering latch at 96pt and chain icon at 64x96pt minimum."
+      },
+      "transparent": true
+    },
+    "jumpscares": {
+      "image": "jumpscares-sheet.png",
+      "manifest": "jumpscares-sheet.json",
+      "size": [
+        1280,
+        768
+      ],
+      "frame_size": [
+        256,
+        256
+      ],
+      "frames": {
+        "watcher_breach/0": {
+          "x": 0,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "watcher_breach",
+          "index": 0
+        },
+        "watcher_breach/1": {
+          "x": 256,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "watcher_breach",
+          "index": 1
+        },
+        "watcher_breach/2": {
+          "x": 512,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "watcher_breach",
+          "index": 2
+        },
+        "watcher_breach/3": {
+          "x": 768,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "watcher_breach",
+          "index": 3
+        },
+        "watcher_breach/4": {
+          "x": 1024,
+          "y": 0,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "watcher_breach",
+          "index": 4
+        },
+        "chute_crawler_lunge/0": {
+          "x": 0,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "chute_crawler_lunge",
+          "index": 0
+        },
+        "chute_crawler_lunge/1": {
+          "x": 256,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "chute_crawler_lunge",
+          "index": 1
+        },
+        "chute_crawler_lunge/2": {
+          "x": 512,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "chute_crawler_lunge",
+          "index": 2
+        },
+        "chute_crawler_lunge/3": {
+          "x": 768,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "chute_crawler_lunge",
+          "index": 3
+        },
+        "chute_crawler_lunge/4": {
+          "x": 1024,
+          "y": 256,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "chute_crawler_lunge",
+          "index": 4
+        },
+        "trap_execution/0": {
+          "x": 0,
+          "y": 512,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "trap_execution",
+          "index": 0
+        },
+        "trap_execution/1": {
+          "x": 256,
+          "y": 512,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "trap_execution",
+          "index": 1
+        },
+        "trap_execution/2": {
+          "x": 512,
+          "y": 512,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "trap_execution",
+          "index": 2
+        },
+        "trap_execution/3": {
+          "x": 768,
+          "y": 512,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "trap_execution",
+          "index": 3
+        },
+        "trap_execution/4": {
+          "x": 1024,
+          "y": 512,
+          "w": 256,
+          "h": 256,
+          "pivot": [
+            0.5,
+            0.5
+          ],
+          "sequence": "trap_execution",
+          "index": 4
+        }
+      },
+      "animations": {
+        "watcher_breach": {
+          "frames": [
+            "watcher_breach/0",
+            "watcher_breach/1",
+            "watcher_breach/2",
+            "watcher_breach/3",
+            "watcher_breach/4"
+          ],
+          "fps": 12,
+          "loop": false,
+          "hold_last_ms": 600,
+          "timing_ms": [
+            90,
+            70,
+            60,
+            60,
+            600
+          ],
+          "display": "scale to cover full viewport (nearest-neighbour), add screen shake"
+        },
+        "chute_crawler_lunge": {
+          "frames": [
+            "chute_crawler_lunge/0",
+            "chute_crawler_lunge/1",
+            "chute_crawler_lunge/2",
+            "chute_crawler_lunge/3",
+            "chute_crawler_lunge/4"
+          ],
+          "fps": 12,
+          "loop": false,
+          "hold_last_ms": 600,
+          "timing_ms": [
+            90,
+            70,
+            60,
+            60,
+            600
+          ],
+          "display": "scale to cover full viewport (nearest-neighbour), add screen shake"
+        },
+        "trap_execution": {
+          "frames": [
+            "trap_execution/0",
+            "trap_execution/1",
+            "trap_execution/2",
+            "trap_execution/3",
+            "trap_execution/4"
+          ],
+          "fps": 12,
+          "loop": false,
+          "hold_last_ms": 600,
+          "timing_ms": [
+            400,
+            120,
+            100,
+            500,
+            1200
+          ],
+          "display": "scale to cover full viewport (nearest-neighbour), add screen shake"
+        }
+      },
+      "transparent": false
+    },
+    "v12_props": {
+      "image": "v12-props-sheet.png",
+      "manifest": "v12-props-sheet.json",
+      "size": [
+        992,
+        664
+      ],
+      "frames": {
+        "timecard/blank": {
+          "x": 8,
+          "y": 8,
+          "w": 320,
+          "h": 448,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "timecard/clocked_in": {
+          "x": 336,
+          "y": 8,
+          "w": 320,
+          "h": 448,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "timecard/shift_cleared": {
+          "x": 664,
+          "y": 8,
+          "w": 320,
+          "h": 448,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "start_switch/off": {
+          "x": 8,
+          "y": 464,
+          "w": 192,
+          "h": 192,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "start_switch/on": {
+          "x": 336,
+          "y": 464,
+          "w": 192,
+          "h": 192,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        }
+      },
+      "notes": {
+        "timecard": "Shift 1 first-run intake ritual only (skippable on retries). blank -> tap/hold stamps clocked_in. shift_cleared at 06:00 AM with quota met; 'SHIFT X' X is a placeholder glyph - draw the live shift number over it or use as-is.",
+        "start_switch": "Shifts 2-5 & retries: physical Start Switch on the CRT bezel. off -> on when flipped."
+      },
+      "transparent": true
+    },
+    "vfx": {
+      "image": "vfx-sheet.png",
+      "manifest": "vfx-sheet.json",
+      "size": [
+        872,
+        520
+      ],
+      "frames": {
+        "vfx/lint_puff_1": {
+          "x": 8,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/lint_puff_2": {
+          "x": 272,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/lint_puff_3": {
+          "x": 440,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/lint_puff_4": {
+          "x": 608,
+          "y": 8,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/grime_burst_1": {
+          "x": 8,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/grime_burst_2": {
+          "x": 272,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/grime_burst_3": {
+          "x": 440,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/grime_burst_4": {
+          "x": 608,
+          "y": 144,
+          "w": 128,
+          "h": 128,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/fold_snap_1": {
+          "x": 8,
+          "y": 280,
+          "w": 160,
+          "h": 160,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/fold_snap_2": {
+          "x": 272,
+          "y": 280,
+          "w": 160,
+          "h": 160,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/fold_snap_3": {
+          "x": 440,
+          "y": 280,
+          "w": 160,
+          "h": 160,
+          "pivot": [
+            0.5,
+            0.5
+          ]
+        },
+        "vfx/trail_green": {
+          "x": 608,
+          "y": 280,
+          "w": 256,
+          "h": 64,
+          "pivot": [
+            0.9,
+            0.5
+          ]
+        },
+        "vfx/trail_red_jagged": {
+          "x": 8,
+          "y": 448,
+          "w": 256,
+          "h": 64,
+          "pivot": [
+            0.88,
+            0.5
+          ]
+        }
+      },
+      "animations": {
+        "lint_puff": {
+          "frames": [
+            "vfx/lint_puff_1",
+            "vfx/lint_puff_2",
+            "vfx/lint_puff_3",
+            "vfx/lint_puff_4"
+          ],
+          "fps": 16,
+          "loop": false
+        },
+        "grime_burst": {
+          "frames": [
+            "vfx/grime_burst_1",
+            "vfx/grime_burst_2",
+            "vfx/grime_burst_3",
+            "vfx/grime_burst_4"
+          ],
+          "fps": 16,
+          "loop": false
+        },
+        "fold_snap": {
+          "frames": [
+            "vfx/fold_snap_1",
+            "vfx/fold_snap_2",
+            "vfx/fold_snap_3"
+          ],
+          "fps": 18,
+          "loop": false
+        }
+      },
+      "notes": {
+        "trail": "Brush stamps for the phosphor touch-trail: head (pivot) sits under the thumb, tail extends left; rotate each stamp to the swipe direction and chain stamps along the path, fading older ones.",
+        "lint_puff": "Spawn at fold crease on a clean fold together with fold_snap.",
+        "grime_burst": "Wrong direction, contaminated/reject-only item touched, or heavy-fabric impact."
+      },
+      "transparent": true
+    }
+  }
+}

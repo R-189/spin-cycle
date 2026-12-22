@@ -1,0 +1,175 @@
+{
+  "image": "vfx-sheet.png",
+  "size": [
+    872,
+    520
+  ],
+  "frames": {
+    "vfx/lint_puff_1": {
+      "x": 8,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/lint_puff_2": {
+      "x": 272,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/lint_puff_3": {
+      "x": 440,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/lint_puff_4": {
+      "x": 608,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/grime_burst_1": {
+      "x": 8,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/grime_burst_2": {
+      "x": 272,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/grime_burst_3": {
+      "x": 440,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/grime_burst_4": {
+      "x": 608,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/fold_snap_1": {
+      "x": 8,
+      "y": 280,
+      "w": 160,
+      "h": 160,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/fold_snap_2": {
+      "x": 272,
+      "y": 280,
+      "w": 160,
+      "h": 160,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/fold_snap_3": {
+      "x": 440,
+      "y": 280,
+      "w": 160,
+      "h": 160,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "vfx/trail_green": {
+      "x": 608,
+      "y": 280,
+      "w": 256,
+      "h": 64,
+      "pivot": [
+        0.9,
+        0.5
+      ]
+    },
+    "vfx/trail_red_jagged": {
+      "x": 8,
+      "y": 448,
+      "w": 256,
+      "h": 64,
+      "pivot": [
+        0.88,
+        0.5
+      ]
+    }
+  },
+  "animations": {
+    "lint_puff": {
+      "frames": [
+        "vfx/lint_puff_1",
+        "vfx/lint_puff_2",
+        "vfx/lint_puff_3",
+        "vfx/lint_puff_4"
+      ],
+      "fps": 16,
+      "loop": false
+    },
+    "grime_burst": {
+      "frames": [
+        "vfx/grime_burst_1",
+        "vfx/grime_burst_2",
+        "vfx/grime_burst_3",
+        "vfx/grime_burst_4"
+      ],
+      "fps": 16,
+      "loop": false
+    },
+    "fold_snap": {
+      "frames": [
+        "vfx/fold_snap_1",
+        "vfx/fold_snap_2",
+        "vfx/fold_snap_3"
+      ],
+      "fps": 18,
+      "loop": false
+    }
+  },
+  "notes": {
+    "trail": "Brush stamps for the phosphor touch-trail: head (pivot) sits under the thumb, tail extends left; rotate each stamp to the swipe direction and chain stamps along the path, fading older ones.",
+    "lint_puff": "Spawn at fold crease on a clean fold together with fold_snap.",
+    "grime_burst": "Wrong direction, contaminated/reject-only item touched, or heavy-fabric impact."
+  }
+}

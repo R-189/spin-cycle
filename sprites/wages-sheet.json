@@ -1,0 +1,432 @@
+{
+  "image": "wages-sheet.png",
+  "size": [
+    640,
+    448
+  ],
+  "glyph_metrics": {
+    "frame_size": [
+      16,
+      24
+    ],
+    "advance": 14,
+    "provisional": true,
+    "note": "Provisional 24px-tall (2px texel) glyphs pending Marcus HUD money rect; easy to resize or scale."
+  },
+  "frames": {
+    "wages/digit_green_0": {
+      "x": 8,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_0": {
+      "x": 8,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_1": {
+      "x": 28,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_1": {
+      "x": 28,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_2": {
+      "x": 48,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_2": {
+      "x": 48,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_3": {
+      "x": 68,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_3": {
+      "x": 68,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_4": {
+      "x": 88,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_4": {
+      "x": 88,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_5": {
+      "x": 108,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_5": {
+      "x": 108,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_6": {
+      "x": 128,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_6": {
+      "x": 128,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_7": {
+      "x": 148,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_7": {
+      "x": 148,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_8": {
+      "x": 168,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_8": {
+      "x": 168,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_9": {
+      "x": 188,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_9": {
+      "x": 188,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_dollar": {
+      "x": 208,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_dollar": {
+      "x": 208,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_dot": {
+      "x": 228,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_dot": {
+      "x": 228,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_plus": {
+      "x": 248,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_plus": {
+      "x": 248,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_green_minus": {
+      "x": 268,
+      "y": 8,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/digit_red_minus": {
+      "x": 268,
+      "y": 40,
+      "w": 16,
+      "h": 24,
+      "pivot": [
+        0.0,
+        0.0
+      ],
+      "advance": 14
+    },
+    "wages/pay_stub_card": {
+      "x": 8,
+      "y": 76,
+      "w": 320,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "insets": {
+        "left": 28,
+        "right": 28,
+        "top": 24,
+        "bottom": 24
+      }
+    },
+    "wages/withheld_stamp": {
+      "x": 344,
+      "y": 76,
+      "w": 256,
+      "h": 88,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "wages/overtime_badge_0": {
+      "x": 344,
+      "y": 176,
+      "w": 192,
+      "h": 48,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "insets": {
+        "left": 44,
+        "right": 12,
+        "top": 8,
+        "bottom": 8
+      }
+    },
+    "wages/overtime_badge_1": {
+      "x": 344,
+      "y": 232,
+      "w": 192,
+      "h": 48,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "insets": {
+        "left": 44,
+        "right": 12,
+        "top": 8,
+        "bottom": 8
+      }
+    },
+    "chute/paused_full": {
+      "x": 8,
+      "y": 312,
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute/paused_full_blink": {
+      "x": 144,
+      "y": 312,
+      "w": 128,
+      "h": 48,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "garment/dropped_overlay": {
+      "x": 344,
+      "y": 296,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": {
+    "wages/overtime_badge": {
+      "frames": [
+        "wages/overtime_badge_0",
+        "wages/overtime_badge_1"
+      ],
+      "fps": 2,
+      "loop": true
+    },
+    "chute/paused_full_anim": {
+      "frames": [
+        "chute/paused_full",
+        "chute/paused_full_blink"
+      ],
+      "fps": 2,
+      "loop": true
+    }
+  }
+}

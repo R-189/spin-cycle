@@ -1,0 +1,154 @@
+{
+  "image": "widow-sheet.png",
+  "size": [
+    1320,
+    608
+  ],
+  "frames": {
+    "widow/stage1_0": {
+      "x": 8,
+      "y": 8,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/stage1_1": {
+      "x": 336,
+      "y": 8,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/stage1_2": {
+      "x": 664,
+      "y": 8,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/retreat_flash": {
+      "x": 992,
+      "y": 8,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/stage2_0": {
+      "x": 8,
+      "y": 208,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/stage2_1": {
+      "x": 336,
+      "y": 208,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/stage2_2": {
+      "x": 664,
+      "y": 208,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/scuttle_0": {
+      "x": 8,
+      "y": 408,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/scuttle_1": {
+      "x": 336,
+      "y": 408,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/scuttle_2": {
+      "x": 664,
+      "y": 408,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    },
+    "widow/scuttle_3": {
+      "x": 992,
+      "y": 408,
+      "w": 320,
+      "h": 192,
+      "pivot": [
+        0.5,
+        1.0
+      ]
+    }
+  },
+  "animations": {
+    "widow/stage1": {
+      "frames": [
+        "widow/stage1_0",
+        "widow/stage1_1",
+        "widow/stage1_2"
+      ],
+      "fps": 4,
+      "loop": true
+    },
+    "widow/stage2": {
+      "frames": [
+        "widow/stage2_0",
+        "widow/stage2_1",
+        "widow/stage2_2"
+      ],
+      "fps": 6,
+      "loop": true
+    },
+    "widow/retreat": {
+      "frames": [
+        "widow/retreat_flash",
+        "widow/scuttle_0",
+        "widow/scuttle_1",
+        "widow/scuttle_2",
+        "widow/scuttle_3"
+      ],
+      "fps": 12,
+      "loop": false
+    }
+  },
+  "notes": {
+    "anchor": "Anchor pivot (0.5, 1.0) at table-edge horizon (x = stageW * 0.5, y = layout.swipePad.y + 18). Suggested draw width: min(stageW * 0.88, 360) preserving 320:192 aspect ratio.",
+    "blackout": "Draw in the BLACKOUT pass AFTER overlay-blackout_85 (at alpha 0.92..1.0) so the pale fluorescent rim light reads cleanly against the dark tabletop."
+  }
+}

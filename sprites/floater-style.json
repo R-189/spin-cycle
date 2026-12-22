@@ -1,0 +1,92 @@
+{
+  "name": "SPIN CYCLE v1.3 floater style (art spec, data only)",
+  "owner_art": "Clara",
+  "owner_runtime": "Marcus (addFloater lifetime, stacking, stage-scaled font)",
+  "font": {
+    "family": "ui-monospace, monospace",
+    "weight": "bold",
+    "base_px": {
+      "iphone": 22,
+      "ipad": 28
+    },
+    "min_px": {
+      "iphone": 16,
+      "ipad": 28
+    },
+    "note": "Sizes are CSS px of the stage (multiply by dpr for the backing store, as the rest of app.js does). B4: iphone base 22 (was 24). min_px.iphone 16 is the floor for shrink-to-fit (see fit). app.js currently does fontPx = max(min_px, base_px), so min_px must stay <= base_px or the base is raised."
+  },
+  "outline": {
+    "color": "#050706",
+    "width_px": 1,
+    "method": "strokeText with lineWidth 2 (1px each side), lineJoin round, drawn before the fill"
+  },
+  "plate": {
+    "color": "#0B0E0C",
+    "alpha": 0.7,
+    "padding_x_px": 6,
+    "padding_y_px": 5,
+    "border": {
+      "color": "#2A302C",
+      "width_px": 2
+    },
+    "accent_bar": {
+      "width_px": 4,
+      "side": "left",
+      "color": "category color",
+      "note": "optional 4px category-coloured bar on the left edge of the plate"
+    },
+    "corner_radius_px": 0,
+    "note": "Snap plate edges to whole pixels. Plate alpha is independent of the floater fade unless Marcus fades the whole floater. B4: padding 6/5 (was 10/6). Left padding 6 still clears the 4px accent bar."
+  },
+  "categories": {
+    "info": {
+      "color": "#C7D6B5",
+      "palette_name": "Sickly Fluorescent Light",
+      "used_for": "neutral / positive cues: STACKED, REJECTED, FLOW RELIEF, CLOCKED IN, CHUTE SECURED, practice prompts"
+    },
+    "warning": {
+      "color": "#E8A838",
+      "palette_name": "Active CRT Phosphor Amber",
+      "used_for": "BLACKOUT, HOLD LATCH!, 05:00 AM, TRY SWIPING ..."
+    },
+    "critical": {
+      "color": "#E53935",
+      "palette_name": "Threat / Error / Reverse Red",
+      "used_for": "WRONG SWIPE, VIOLATION n/3, TETHER TAUT, FREEZE! HANDS OFF"
+    }
+  },
+  "color_to_category": {
+    "#C7D6B5": "info",
+    "#4ADE80": "info",
+    "#E8A838": "warning",
+    "#F2C46A": "warning",
+    "#E53935": "critical",
+    "#F8A09C": "critical"
+  },
+  "stacking": {
+    "max_visible": 3,
+    "gap_px": 6,
+    "note": "plates must not overlap (acceptance A2)"
+  },
+  "draw_order": [
+    "plate fill",
+    "plate border",
+    "accent bar (optional)",
+    "text outline (strokeText)",
+    "text fill (fillStyle = category color)"
+  ],
+  "fit": {
+    "max_plate_width": "floater anchor rect width (computeFloaterAnchorRect().w = stageW - 24): 366 at 390 wide, 296 at 320 wide",
+    "rule": "shrink-to-fit, single line, no wrap",
+    "steps": [
+      "1. maxPlateW = anchor.w",
+      "2. availTextW = maxPlateW - 2 * padding_x_px",
+      "3. measure text at the device base font (bold, ui-monospace)",
+      "4. if text wider than availTextW: fontPx = max(min_px, floor(base * availTextW / textWidth)); re-measure; if still wider step down 1px at a time to min_px",
+      "5. plateW = min(maxPlateW, textWidth + 2 * padding_x_px); centre the plate on stageW / 2 and clamp it inside [anchor.x, anchor.x + anchor.w]",
+      "6. if text is still wider than availTextW at min_px (not the case for any current FLOATER_COPY string), wrap to 2 lines at spaces and grow the plate height by one line"
+    ],
+    "wrap": "off by default; only as the fallback in step 6. The anchor is 120px tall on phones and holds 3 plates of 32px + 2 gaps of 6px = 108px, so a wrapped plate only fits when it is the only floater or the stack drops to 2.",
+    "current_code_gap": "drawFloaters clamps the plate to stageW - 8 but never shrinks, wraps or clips the text, so long strings draw past the plate and the screen edges."
+  }
+}

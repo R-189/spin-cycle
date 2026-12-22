@@ -1,0 +1,772 @@
+{
+  "image": "hud-controls-sheet.png",
+  "size": [
+    1280,
+    2168
+  ],
+  "frames": {
+    "arrow_up/pending": {
+      "x": 8,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_down/pending": {
+      "x": 144,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_left/pending": {
+      "x": 280,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_right/pending": {
+      "x": 416,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_up/active_next": {
+      "x": 552,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_down/active_next": {
+      "x": 688,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_left/active_next": {
+      "x": 824,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_right/active_next": {
+      "x": 960,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_up/completed": {
+      "x": 1096,
+      "y": 8,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_down/completed": {
+      "x": 8,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_left/completed": {
+      "x": 144,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_right/completed": {
+      "x": 280,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_up/error": {
+      "x": 416,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_down/error": {
+      "x": 552,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_left/error": {
+      "x": 688,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_right/error": {
+      "x": 824,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_up/reverse_trap": {
+      "x": 960,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_down/reverse_trap": {
+      "x": 1096,
+      "y": 144,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_left/reverse_trap": {
+      "x": 8,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_right/reverse_trap": {
+      "x": 144,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_up/pending": {
+      "x": 280,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_down/pending": {
+      "x": 416,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_left/pending": {
+      "x": 552,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_right/pending": {
+      "x": 688,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_up/active_next": {
+      "x": 824,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_down/active_next": {
+      "x": 960,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_left/active_next": {
+      "x": 1096,
+      "y": 280,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_right/active_next": {
+      "x": 8,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_up/completed": {
+      "x": 144,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_down/completed": {
+      "x": 280,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_left/completed": {
+      "x": 416,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_right/completed": {
+      "x": 552,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_up/error": {
+      "x": 688,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_down/error": {
+      "x": 824,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_left/error": {
+      "x": 960,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_right/error": {
+      "x": 1096,
+      "y": 416,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_up/reverse_trap": {
+      "x": 8,
+      "y": 552,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_down/reverse_trap": {
+      "x": 144,
+      "y": 552,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_left/reverse_trap": {
+      "x": 280,
+      "y": 552,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_right/reverse_trap": {
+      "x": 416,
+      "y": 552,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute_latch/ready": {
+      "x": 552,
+      "y": 552,
+      "w": 192,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute_latch/held_shut": {
+      "x": 752,
+      "y": 552,
+      "w": 192,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute_latch/jammed": {
+      "x": 952,
+      "y": 552,
+      "w": 192,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "pull_chain_icon/on": {
+      "x": 8,
+      "y": 752,
+      "w": 128,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "pull_chain_icon/off": {
+      "x": 144,
+      "y": 752,
+      "w": 128,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "timer_bar/frame": {
+      "x": 280,
+      "y": 752,
+      "w": 640,
+      "h": 40,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "timer_bar/fill_amber": {
+      "x": 8,
+      "y": 952,
+      "w": 640,
+      "h": 40,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "timer_bar/fill_red": {
+      "x": 8,
+      "y": 1000,
+      "w": 640,
+      "h": 40,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "timer_bar/fill_green": {
+      "x": 8,
+      "y": 1048,
+      "w": 640,
+      "h": 40,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute_latch/disabled": {
+      "x": 8,
+      "y": 1104,
+      "w": 192,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute_latch/active_alert": {
+      "x": 208,
+      "y": 1104,
+      "w": 192,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute_latch/active_alert_pulse": {
+      "x": 408,
+      "y": 1104,
+      "w": 192,
+      "h": 192,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "ui/pause_panel": {
+      "x": 608,
+      "y": 1104,
+      "w": 192,
+      "h": 144,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "pull_chain/inert": {
+      "x": 8,
+      "y": 1336,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/rest_lit": {
+      "x": 208,
+      "y": 1336,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/mid_lit": {
+      "x": 408,
+      "y": 1336,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/past_lit": {
+      "x": 608,
+      "y": 1336,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/rest_unlit": {
+      "x": 808,
+      "y": 1336,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/mid_unlit": {
+      "x": 1008,
+      "y": 1336,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/past_unlit": {
+      "x": 8,
+      "y": 1680,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/hint_0": {
+      "x": 208,
+      "y": 1680,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/hint_1": {
+      "x": 408,
+      "y": 1680,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/hint_2": {
+      "x": 608,
+      "y": 1680,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pull_chain/snap": {
+      "x": 808,
+      "y": 1680,
+      "w": 192,
+      "h": 336,
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "arrow_upcoming_up": {
+      "x": 8,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_upcoming_down": {
+      "x": 144,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_upcoming_left": {
+      "x": 280,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "arrow_upcoming_right": {
+      "x": 416,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_upcoming_up": {
+      "x": 552,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_upcoming_down": {
+      "x": 688,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_upcoming_left": {
+      "x": 824,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "double_upcoming_right": {
+      "x": 960,
+      "y": 2032,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "ui/alarm_steady_tint": {
+      "x": 1096,
+      "y": 2032,
+      "w": 8,
+      "h": 8,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": {
+    "active_pulse": {
+      "note": "engine-side: scale 1.0->1.08 and glow alpha pulse at ~2 Hz on the active_next arrow",
+      "fps": 0
+    },
+    "error_shake": {
+      "note": "engine-side: swap to error state + horizontal shake 6px for 180ms",
+      "fps": 0
+    }
+  },
+  "notes": {
+    "reverse_trap": "Shown pointing in the displayed direction; player must swipe the OPPOSITE direction. Silhouette is jagged with notched sides and a split swallowtail plus skull badge, so it is distinguishable from normal arrows without colour.",
+    "pending": "Hollow/outline stencil (unfilled) so pending vs completed differs by fill as well as colour.",
+    "completed": "Solid filled green.",
+    "double": "Double-chevron heavy-fabric step: two rapid swipes in that direction. reverse_trap variants of double are included for combined modifiers.",
+    "timer_bar": "Draw fill clipped/scaled horizontally inside frame inset (8px).",
+    "touch_targets": "Latch and pull-chain icons are >= 48pt; recommend rendering latch at 96pt and chain icon at 64x96pt minimum.",
+    "upcoming": "Build 3: arrow_upcoming_<dir> / double_upcoming_<dir> are higher-contrast replacements for the */pending frames on steps after the current step (i > stepIndex). Same silhouette as the matching pending frame: light fill #A9B99A, muted rim #8A9880, 2px dark outline #050706. Draw at alpha 1.0 (pending was drawn at 0.62).",
+    "alarm_steady_tint": "Build 3 reduce-flashing: ui/alarm_steady_tint is a solid opaque #E53935 8x8 tile. Stretch it over the full stage (0,0,stageW,stageH) at a fixed globalAlpha of 0.25 instead of pulsing overlay_red_alarm_strobe. Solid colour, so stretching/tiling/9-slice is safe."
+  },
+  "states": [
+    "pending",
+    "active_next",
+    "completed",
+    "error",
+    "reverse_trap"
+  ],
+  "directions": [
+    "up",
+    "down",
+    "left",
+    "right"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "sheet": "backlog_ui",
+  "panels": {
+    "briefing": {
+      "frame": "ui/briefing_panel",
+      "slice": 24,
+      "safeInset": 28,
+      "theme": "amber",
+      "decorExtent": 14,
+      "cornerScale": {
+        "iphone": 2,
+        "ipad": 3
+      },
+      "decorExtentCssPx": {
+        "iphone": 28,
+        "ipad": 42
+      },
+      "recommendedPaddingCssPx": {
+        "iphone": 28,
+        "ipad": 40
+      }
+    },
+    "clear": {
+      "frame": "ui/clear_panel",
+      "slice": 24,
+      "safeInset": 28,
+      "theme": "green",
+      "decorExtent": 14,
+      "cornerScale": {
+        "iphone": 2,
+        "ipad": 3
+      },
+      "decorExtentCssPx": {
+        "iphone": 28,
+        "ipad": 42
+      },
+      "recommendedPaddingCssPx": {
+        "iphone": 28,
+        "ipad": 40
+      }
+    },
+    "retry": {
+      "frame": "ui/retry_panel",
+      "slice": 24,
+      "safeInset": 28,
+      "theme": "red",
+      "decorExtent": 14,
+      "cornerScale": {
+        "iphone": 2,
+        "ipad": 3
+      },
+      "decorExtentCssPx": {
+        "iphone": 28,
+        "ipad": 42
+      },
+      "recommendedPaddingCssPx": {
+        "iphone": 28,
+        "ipad": 40
+      }
+    }
+  },
+  "notes": "B4: corner brackets moved to hug the inner frame edge and end at source 14 (were source 16..24); dark side grooves moved from x 18..19 / 172..173 to x 12..13 / 178..179. Decorations now stay within 14 source px of each edge. slice stays 24 because app.js hardcodes i = 24 (JSON slice is not read). Text must start at or past decorExtent * cornerScale from the panel outer edge: 28 CSS px on phones (current 2px border + 28px padding = 30, OK), 42 CSS px on iPad (current 30, needs padding >= 40)."
+}

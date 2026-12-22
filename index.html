@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#050706" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050706'/%3E%3Crect x='3' y='3' width='26' height='26' fill='none' stroke='%23E8A838' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23C7D6B5' stroke-width='2'/%3E%3C/svg%3E" />
+  <title>SPIN CYCLE — Unit 06</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Main 3-band interactive canvas stage -->
+    <canvas id="game-canvas" aria-label="SPIN CYCLE Game Stage"></canvas>
+
+    <!-- Visual Audio Cue Bezel Pulses (for muted mobile play) -->
+    <div id="vac-layer" class="vac-layer" aria-hidden="true">
+      <div id="vac-left" class="vac-pulse vac-left"></div>
+      <div id="vac-center" class="vac-pulse vac-center"></div>
+      <div id="vac-right" class="vac-pulse vac-right"></div>
+      <div id="vac-widow" class="vac-pulse vac-widow"></div>
+      <div id="vac-caption" class="vac-caption"></div>
+    </div>
+
+    <!-- Practice Warmup Skip Bar (visible only during Shift 1 2-swipe Clock-In Test Fold) -->
+    <div id="practice-bar" class="practice-bar hidden">
+      <span id="practice-banner-text">CLOCK-IN TEST FOLD · NO TIMER · NO THREATS</span>
+      <button type="button" id="btn-skip-warmup" class="skip-warmup-btn">Skip Warmup</button>
+    </div>
+
+    <!-- Desktop-only subtle keyboard hint bar -->
+    <div id="desktop-hints" class="desktop-hints" aria-hidden="true">
+      <span id="hint-swipe"><kbd>WASD</kbd>/<kbd>ARROWS</kbd> SWIPE</span>
+      <span id="hint-chain"><kbd>L</kbd> LAMP CHAIN</span>
+      <span id="hint-latch"><kbd>HOLD C</kbd> CHUTE LATCH</span>
+    </div>
+
+    <!-- BOOT_CRT Title Overlay -->
+    <section id="screen-boot" class="crt-overlay screen-boot" role="dialog" aria-label="SPIN CYCLE Terminal">
+      <div class="crt-panel">
+        <div class="crt-header-strip">
+          <span class="crt-led"></span>
+          <span id="terminal-header-text">UNIT 06 // NIGHT PROCESSING TERMINAL</span>
+          <span id="terminal-rev-text" class="crt-ver">BUILD 4 · v1.6</span>
+        </div>
+
+        <h1 class="crt-title">SPIN CYCLE</h1>
+        <p class="crt-subtitle">LAUNDRY PROCESSING UNIT 06</p>
+        <p class="crt-tagline">EVERY CREASE COUNTS.</p>
+
+        <div class="crt-divider"></div>
+
+        <div class="crt-notice">
+          <p>NOTICE: THIS UNIT CONTAINS FLASHING LIGHTS AND SUDDEN LOUD SOUNDS.</p>
+          <p>AUDIO IS RECOMMENDED. HEADPHONES RECOMMENDED.</p>
+        </div>
+
+        <div class="shift-selector">
+          <div id="select-assignment-label" class="section-label">SELECT ASSIGNMENT</div>
+          <div id="shift-buttons" class="shift-grid" role="radiogroup" aria-label="Select Shift">
+            <button type="button" class="shift-btn active" data-shift="1">SHIFT 1<small>ORIENTATION</small></button>
+            <button type="button" class="shift-btn" data-shift="2">SHIFT 2<small>INSPECTION</small></button>
+            <button type="button" class="shift-btn" data-shift="3">SHIFT 3<small>CONTAINMENT</small></button>
+            <button type="button" class="shift-btn" data-shift="4">SHIFT 4<small>BIOHAZARD</small></button>
+            <button type="button" class="shift-btn" data-shift="5">SHIFT 5<small>FINAL QUOTA</small></button>
+            <button type="button" class="shift-btn overtime-btn" data-shift="6">GRAVEYARD<small>SHIFT</small></button>
+          </div>
+        </div>
+
+        <div class="settings-row">
+          <button type="button" id="toggle-sound" class="toggle-btn on" aria-pressed="true">SOUND: ON</button>
+          <button type="button" id="toggle-vac" class="toggle-btn on" aria-pressed="true">VISUAL CUES: ON</button>
+          <button type="button" id="toggle-cb" class="toggle-btn" aria-pressed="false">COLORBLIND: OFF</button>
+          <button type="button" id="toggle-reduce-flash" class="toggle-btn" aria-pressed="false">REDUCE FLASHING: OFF</button>
+        </div>
+
+        <div id="boot-volume-sliders" class="volume-sliders compact">
+          <label class="vol-row"><span>MASTER</span><input type="range" data-vol="master" min="0" max="100" step="5" value="100" /></label>
+          <label class="vol-row"><span>AMBIENCE</span><input type="range" data-vol="bed" min="0" max="100" step="5" value="100" /></label>
+          <label class="vol-row"><span>SFX</span><input type="range" data-vol="sfx" min="0" max="100" step="5" value="100" /></label>
+          <label class="vol-row"><span>THREATS</span><input type="range" data-vol="threats" min="0" max="100" step="5" value="100" /></label>
+        </div>
+
+        <div id="overtime-best-line" class="section-label overtime-best">GRAVEYARD RECORD: 0 ITEMS</div>
+        <div id="career-earnings-line" class="section-label career-earnings">CAREER EARNINGS: $0.00</div>
+        <div id="career-memos" class="career-memos hidden">
+          <div class="career-memos-header section-label">PERSONNEL FILE // UNIT 06</div>
+          <ul class="career-memos-list"></ul>
+        </div>
+        <button type="button" id="btn-clock-in" class="primary-cta">CLOCK IN // STATION 06</button>
+      </div>
+    </section>
+
+    <!-- SHIFT_BRIEFING / Tactile Intake Card & Start Switch Overlay -->
+    <section id="screen-briefing" class="crt-overlay hidden" role="dialog" aria-label="Shift Briefing">
+      <div class="crt-panel briefing-panel">
+        <canvas id="briefing-panel-art" class="panel-art-canvas" aria-hidden="true"></canvas>
+        <div class="crt-header-strip">
+          <span class="crt-led amber"></span>
+          <span id="briefing-header">SHIFT 1 // ORIENTATION</span>
+          <span id="briefing-quota">QUOTA: 15</span>
+        </div>
+
+        <!-- Shift 1 First-Run Grimy Laminated Intake Card -->
+        <div id="intake-card-box" class="intake-card hidden">
+          <div class="intake-card-row"><span id="intake-timecard-sprite" class="timecard-sprite" aria-hidden="true"></span><div style="flex:1;min-width:0"><div class="intake-card-head">
+            <span id="intake-card-header">UNIT #06 // EMPLOYEE INTAKE CARD</span>
+            <span id="intake-stamp-badge" class="stamp-badge">UNSTAMPED</span>
+          </div>
+          <p id="intake-card-text" class="intake-card-text">SIGN / STAMP TO ACCEPT NIGHT SHIFT ASSIGNMENT. REMAIN SEATED AT STATION 06.</p>
+          <button type="button" id="btn-stamp-intake" class="stamp-btn">STAMP INTAKE CARD</button></div></div>
+        </div>
+
+        <div id="briefing-lines" class="crt-copy-block"></div>
+
+        <div class="crt-divider"></div>
+
+        <div id="briefing-tips" class="crt-tips-block"></div>
+
+        <!-- Bolted CRT Deck Tactile Start Switch -->
+        <div class="switch-deck">
+          <button type="button" id="btn-begin-shift" class="tactile-switch" aria-label="Flip Start Switch to Begin Shift">
+            <span class="switch-sprite" aria-hidden="true"></span>
+            <span id="begin-shift-label" class="switch-label">FLIP START SWITCH // PLAY</span>
+          </button>
+          <button type="button" id="btn-briefing-back" class="secondary-cta">CHANGE SHIFT</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHIFT_CLEAR Punched Timecard + Pay Stub Overlay -->
+    <section id="screen-clear" class="crt-overlay hidden" role="dialog" aria-label="Shift Cleared">
+      <div class="crt-panel clear-panel">
+        <canvas id="clear-panel-art" class="panel-art-canvas" aria-hidden="true"></canvas>
+        <div class="crt-header-strip">
+          <span class="crt-led green"></span>
+          <span id="clear-header-text">COMPLIANCE VERIFIED</span>
+          <span>06:00 AM</span>
+        </div>
+
+        <div class="timecard-punch">
+          <span class="timecard-sprite cleared" aria-hidden="true"></span>
+          <div id="timecard-stamp" class="timecard-stamp">SHIFT 1 CLEARED — 06:00 AM // PUNCHED OUT</div>
+        </div>
+
+        <div id="clear-pay-stub" class="pay-stub">
+          <canvas id="pay-stub-art" class="pay-stub-art" aria-hidden="true"></canvas>
+          <div id="pay-stub-title" class="pay-stub-title">PAY STUB // STATION 06</div>
+          <div id="pay-stub-rows" class="pay-stub-rows"></div>
+        </div>
+
+        <div id="clear-lines" class="crt-copy-block"></div>
+
+        <div id="clear-stats" class="stats-grid"></div>
+
+        <div class="overlay-actions">
+          <button type="button" id="btn-next-shift" class="primary-cta">NEXT SHIFT</button>
+          <button type="button" id="btn-clear-menu" class="secondary-cta">MAIN TERMINAL</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RETRY_OR_MENU Termination Overlay (One-Line Incident Code + Withheld Stamp + Instant Retry) -->
+    <section id="screen-retry" class="crt-overlay hidden" role="dialog" aria-label="Employment Terminated">
+      <div class="crt-panel danger-panel">
+        <canvas id="retry-panel-art" class="panel-art-canvas" aria-hidden="true"></canvas>
+        <div class="crt-header-strip danger">
+          <span class="crt-led red"></span>
+          <span id="retry-header-text">INCIDENT REPORT // UNIT 06</span>
+          <span id="retry-terminated-text">TERMINATED</span>
+        </div>
+
+        <div id="incident-code-banner" class="incident-banner">INCIDENT 06: THREE VIOLATIONS LOGGED</div>
+        <div id="incident-entity-line" class="incident-entity hidden"></div>
+
+        <div id="retry-withheld-box" class="withheld-box">
+          <canvas id="withheld-stamp-art" class="withheld-stamp-art" aria-hidden="true"></canvas>
+          <div id="retry-withheld-text" class="withheld-text">WAGES WITHHELD PENDING INCIDENT REVIEW.</div>
+        </div>
+
+        <div id="retry-lines" class="crt-copy-block danger-text"></div>
+
+        <div id="retry-stats" class="stats-grid"></div>
+
+        <div class="overlay-actions">
+          <button type="button" id="btn-retry" class="primary-cta danger-cta">RETRY SHIFT [INSTANT]</button>
+          <button type="button" id="btn-retry-menu" class="secondary-cta">MAIN TERMINAL</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- v1.3/v1.4 Pause button + pause panel with volume sliders -->
+    <button type="button" id="btn-clock-out" class="clock-out-btn hidden" aria-label="Clock Out">CLOCK OUT</button>
+    <button type="button" id="btn-pause" class="pause-btn hidden" aria-label="Pause">II</button>
+    <section id="screen-pause" class="crt-overlay pause-overlay hidden" role="dialog" aria-label="Paused">
+      <div class="crt-panel pause-panel">
+        <canvas id="pause-panel-art" class="pause-panel-art panel-art-canvas" aria-hidden="true"></canvas>
+        <h2 id="pause-title" class="pause-title">STATION PAUSED</h2>
+        <div id="pause-lines" class="crt-copy-block"></div>
+        <div class="pause-toggles">
+          <button type="button" id="toggle-pause-reduce-flash" class="toggle-btn" aria-pressed="false">REDUCE FLASHING: OFF</button>
+        </div>
+        <div id="pause-volume-sliders" class="volume-sliders">
+          <label class="vol-row"><span>MASTER</span><input type="range" data-vol="master" min="0" max="100" step="5" value="100" /></label>
+          <label class="vol-row"><span>AMBIENCE</span><input type="range" data-vol="bed" min="0" max="100" step="5" value="100" /></label>
+          <label class="vol-row"><span>SFX</span><input type="range" data-vol="sfx" min="0" max="100" step="5" value="100" /></label>
+          <label class="vol-row"><span>THREATS</span><input type="range" data-vol="threats" min="0" max="100" step="5" value="100" /></label>
+        </div>
+        <div class="overlay-actions">
+          <button type="button" id="btn-pause-resume" class="primary-cta">RESUME</button>
+          <button type="button" id="btn-pause-restart" class="secondary-cta">RESTART SHIFT</button>
+          <button type="button" id="btn-pause-quit" class="secondary-cta">EXIT TO TITLE</button>
+        </div>
+      </div>
+    </section>
+    <!-- Loading Indicator -->
+    <div id="loading-banner" class="loading-banner">
+      <span id="loading-banner-text">INITIALIZING UNIT 06 CRT...</span>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

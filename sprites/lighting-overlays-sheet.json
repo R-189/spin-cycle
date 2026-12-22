@@ -1,0 +1,86 @@
+{
+  "image": "lighting-overlays-sheet.png",
+  "size": [
+    1202,
+    1714
+  ],
+  "note": "Sheet holds 1/3-scale thumbnails; use the full-res overlay-*.png files in game (1170x2535, iPhone 9:19.5). Scale/crop to cover iPad 3:4 and 4:3.",
+  "lamp_origin_full_res": [
+    936,
+    304
+  ],
+  "frames": {
+    "light_cone_lit": {
+      "x": 8,
+      "y": 8,
+      "w": 390,
+      "h": 845,
+      "full_res_file": "overlay-light_cone_lit.png",
+      "full_res_size": [
+        1170,
+        2535
+      ],
+      "blend_note": "additive/screen blend, alpha<=92"
+    },
+    "light_flicker": {
+      "x": 406,
+      "y": 8,
+      "w": 390,
+      "h": 845,
+      "full_res_file": "overlay-light_flicker.png",
+      "full_res_size": [
+        1170,
+        2535
+      ],
+      "blend_note": "normal blend; alternate with light_cone_lit at 10-14 fps during FLICKER"
+    },
+    "blackout_85": {
+      "x": 804,
+      "y": 8,
+      "w": 390,
+      "h": 845,
+      "full_res_file": "overlay-blackout_85.png",
+      "full_res_size": [
+        1170,
+        2535
+      ],
+      "blend_note": "normal blend; dims table ~85% (alpha 217), faint residual near lamp"
+    },
+    "crt_scanlines": {
+      "x": 8,
+      "y": 861,
+      "w": 390,
+      "h": 845,
+      "full_res_file": "overlay-crt_scanlines.png",
+      "full_res_size": [
+        1170,
+        2535
+      ],
+      "blend_note": "multiply/normal blend over whole viewport"
+    },
+    "vignette_tension": {
+      "x": 406,
+      "y": 861,
+      "w": 390,
+      "h": 845,
+      "full_res_file": "overlay-vignette_tension.png",
+      "full_res_size": [
+        1170,
+        2535
+      ],
+      "blend_note": "normal blend; raise opacity with trap tension"
+    },
+    "red_alarm_strobe": {
+      "x": 804,
+      "y": 861,
+      "w": 390,
+      "h": 845,
+      "full_res_file": "overlay-red_alarm_strobe.png",
+      "full_res_size": [
+        1170,
+        2535
+      ],
+      "blend_note": "additive/normal; pulse alpha during strikes / execution"
+    }
+  }
+}

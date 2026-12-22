@@ -1,0 +1,158 @@
+{
+  "image": "backlog-ui-sheet.png",
+  "size": [
+    640,
+    520
+  ],
+  "frames": {
+    "ui/briefing_panel": {
+      "x": 8,
+      "y": 8,
+      "w": 192,
+      "h": 144,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "nineSlice": {
+        "left": 24,
+        "right": 24,
+        "top": 24,
+        "bottom": 24
+      },
+      "safeInset": 28,
+      "decorExtent": 14
+    },
+    "ui/clear_panel": {
+      "x": 212,
+      "y": 8,
+      "w": 192,
+      "h": 144,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "nineSlice": {
+        "left": 24,
+        "right": 24,
+        "top": 24,
+        "bottom": 24
+      },
+      "safeInset": 28,
+      "decorExtent": 14
+    },
+    "ui/retry_panel": {
+      "x": 416,
+      "y": 8,
+      "w": 192,
+      "h": 144,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "nineSlice": {
+        "left": 24,
+        "right": 24,
+        "top": 24,
+        "bottom": 24
+      },
+      "safeInset": 28,
+      "decorExtent": 14
+    },
+    "timecard_int/blank": {
+      "x": 8,
+      "y": 168,
+      "w": 160,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "timecard_int/clocked_in": {
+      "x": 180,
+      "y": 168,
+      "w": 160,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "timecard_int/shift_cleared": {
+      "x": 352,
+      "y": 168,
+      "w": 160,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "start_switch_int/off": {
+      "x": 528,
+      "y": 168,
+      "w": 96,
+      "h": 96,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "start_switch_int/on": {
+      "x": 528,
+      "y": 276,
+      "w": 96,
+      "h": 96,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "cb_cue/up": {
+      "x": 8,
+      "y": 408,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "cb_cue/down": {
+      "x": 84,
+      "y": 408,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "cb_cue/left": {
+      "x": 160,
+      "y": 408,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "cb_cue/right": {
+      "x": 236,
+      "y": 408,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "notes": {
+    "panels": "Opaque 9-slice panels matching ui/pause_panel bezel (192x144, 24px 9-slice insets, 28px text-safe inset). Briefing=amber, Clear=green, Retry=red. B4: corner brackets moved to hug the inner frame edge and end at source 14 (were source 16..24); dark side grooves moved from x 18..19 / 172..173 to x 12..13 / 178..179. Decorations now stay within 14 source px of each edge. slice stays 24 because app.js hardcodes i = 24 (JSON slice is not read).",
+    "integer_props": "timecard_int/* (160x224) and start_switch_int/* (96x96) for crisp 1x/2x integer menu scaling.",
+    "cb_cue": "Distinct high-contrast geometric overlays for plain arrow_* frames: up=triangle, down=square, left=diamond, right=circle. Draw over base arrow when colorblind mode is enabled."
+  }
+}

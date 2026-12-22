@@ -1,0 +1,416 @@
+{
+  "image": "environment-props-sheet.png",
+  "size": [
+    2048,
+    1392
+  ],
+  "frames": {
+    "chute/closed_flap": {
+      "x": 8,
+      "y": 8,
+      "w": 256,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute/rattling_ajar": {
+      "x": 272,
+      "y": 8,
+      "w": 256,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute/open_dark_mouth": {
+      "x": 536,
+      "y": 8,
+      "w": 256,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute/crawler_eyes": {
+      "x": 800,
+      "y": 8,
+      "w": 256,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute/crawler_claws": {
+      "x": 1064,
+      "y": 8,
+      "w": 256,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "chute/crawler_emerging": {
+      "x": 1328,
+      "y": 8,
+      "w": 256,
+      "h": 224,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "window/empty": {
+      "x": 1592,
+      "y": 8,
+      "w": 384,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "window/distant_shadow": {
+      "x": 8,
+      "y": 272,
+      "w": 384,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "window/hands_on_glass": {
+      "x": 400,
+      "y": 272,
+      "w": 384,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "window/red_inspection_bulb_on": {
+      "x": 792,
+      "y": 272,
+      "w": 384,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "lamp/lamp_lit": {
+      "x": 1184,
+      "y": 272,
+      "w": 192,
+      "h": 288,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "lamp/lamp_flicker": {
+      "x": 1384,
+      "y": 272,
+      "w": 192,
+      "h": 288,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "lamp/lamp_off": {
+      "x": 1584,
+      "y": 272,
+      "w": 192,
+      "h": 288,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "lamp/pull_chain_up": {
+      "x": 1784,
+      "y": 272,
+      "w": 192,
+      "h": 288,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "lamp/pull_chain_down": {
+      "x": 8,
+      "y": 568,
+      "w": 192,
+      "h": 288,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/blank": {
+      "x": 208,
+      "y": 568,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/normal": {
+      "x": 536,
+      "y": 568,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/glitch_1": {
+      "x": 864,
+      "y": 568,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/glitch_2": {
+      "x": 1192,
+      "y": 568,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/glitch_3": {
+      "x": 1520,
+      "y": 568,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/overlay_scanlines_glass": {
+      "x": 8,
+      "y": 864,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/overlay_glitch_1": {
+      "x": 336,
+      "y": 864,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/overlay_glitch_2": {
+      "x": 664,
+      "y": 864,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "crt/overlay_glitch_3": {
+      "x": 992,
+      "y": 864,
+      "w": 320,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "strike_bulb/unlit": {
+      "x": 1320,
+      "y": 864,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "strike_bulb/glowing_red": {
+      "x": 1392,
+      "y": 864,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "strike_bulb/blown": {
+      "x": 1464,
+      "y": 864,
+      "w": 64,
+      "h": 64,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "intake_bin/empty": {
+      "x": 1536,
+      "y": 864,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "intake_bin/low": {
+      "x": 1768,
+      "y": 864,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "intake_bin/medium": {
+      "x": 8,
+      "y": 1128,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "intake_bin/full": {
+      "x": 240,
+      "y": 1128,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "completed_basket/empty": {
+      "x": 472,
+      "y": 1128,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "completed_basket/low": {
+      "x": 704,
+      "y": 1128,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "completed_basket/medium": {
+      "x": 936,
+      "y": 1128,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "completed_basket/full": {
+      "x": 1168,
+      "y": 1128,
+      "w": 224,
+      "h": 256,
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": {
+    "chute_rattle": {
+      "frames": [
+        "chute/closed_flap",
+        "chute/rattling_ajar"
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "chute_crawler_escalate": {
+      "frames": [
+        "chute/open_dark_mouth",
+        "chute/crawler_eyes",
+        "chute/crawler_claws",
+        "chute/crawler_emerging"
+      ],
+      "fps": 4,
+      "loop": false
+    },
+    "lamp_flicker": {
+      "frames": [
+        "lamp/lamp_lit",
+        "lamp/lamp_flicker",
+        "lamp/lamp_off",
+        "lamp/lamp_flicker"
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "crt_glitch": {
+      "frames": [
+        "crt/normal",
+        "crt/glitch_1",
+        "crt/normal",
+        "crt/glitch_2",
+        "crt/glitch_3",
+        "crt/normal"
+      ],
+      "fps": 14,
+      "loop": false
+    },
+    "strike_bulb_blow": {
+      "frames": [
+        "strike_bulb/glowing_red",
+        "strike_bulb/blown"
+      ],
+      "fps": 6,
+      "loop": false
+    }
+  },
+  "notes": {
+    "crt": "Use crt/blank as base, draw live Shift Clock / Quota / rule cards inside safe rect [36,32,284,168] (screen aperture [26,24,294,176]), then composite crt/overlay_scanlines_glass and optional crt/overlay_glitch_1..3 on top.",
+    "strike_bulb": "Overlay on the 3 sockets in the CRT lower panel (crt frames are drawn with empty sockets). Socket centers in crt frame: (110,212), (154,212), (198,212); bulb pivot center.",
+    "lamp": "pull_chain_up / pull_chain_down are full lamp frames with chain at rest / pulled; swap while finger holds the chain.",
+    "intake_bin": "full = 4 garments, shows red OVERFLOW band (warning that a 5th drop = overflow strike).",
+    "completed_basket": "full = stack rising above rim."
+  }
+}

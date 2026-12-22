@@ -1,0 +1,265 @@
+{
+  "image": "jumpscares-sheet.png",
+  "size": [
+    960,
+    1664
+  ],
+  "frame_size": [
+    192,
+    416
+  ],
+  "columns": 5,
+  "rows": 4,
+  "row_sequences": [
+    "watcher_breach",
+    "chute_crawler_lunge",
+    "trap_execution",
+    "lights_out"
+  ],
+  "frames": {
+    "watcher_breach/0": {
+      "x": 0,
+      "y": 0,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "watcher_breach",
+      "index": 0
+    },
+    "watcher_breach/1": {
+      "x": 192,
+      "y": 0,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "watcher_breach",
+      "index": 1
+    },
+    "watcher_breach/2": {
+      "x": 384,
+      "y": 0,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "watcher_breach",
+      "index": 2
+    },
+    "watcher_breach/3": {
+      "x": 576,
+      "y": 0,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "watcher_breach",
+      "index": 3
+    },
+    "watcher_breach/4": {
+      "x": 768,
+      "y": 0,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "watcher_breach",
+      "index": 4
+    },
+    "chute_crawler_lunge/0": {
+      "x": 0,
+      "y": 416,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "chute_crawler_lunge",
+      "index": 0
+    },
+    "chute_crawler_lunge/1": {
+      "x": 192,
+      "y": 416,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "chute_crawler_lunge",
+      "index": 1
+    },
+    "chute_crawler_lunge/2": {
+      "x": 384,
+      "y": 416,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "chute_crawler_lunge",
+      "index": 2
+    },
+    "chute_crawler_lunge/3": {
+      "x": 576,
+      "y": 416,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "chute_crawler_lunge",
+      "index": 3
+    },
+    "chute_crawler_lunge/4": {
+      "x": 768,
+      "y": 416,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "chute_crawler_lunge",
+      "index": 4
+    },
+    "trap_execution/0": {
+      "x": 0,
+      "y": 832,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "trap_execution",
+      "index": 0
+    },
+    "trap_execution/1": {
+      "x": 192,
+      "y": 832,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "trap_execution",
+      "index": 1
+    },
+    "trap_execution/2": {
+      "x": 384,
+      "y": 832,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "trap_execution",
+      "index": 2
+    },
+    "trap_execution/3": {
+      "x": 576,
+      "y": 832,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "trap_execution",
+      "index": 3
+    },
+    "trap_execution/4": {
+      "x": 768,
+      "y": 832,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "trap_execution",
+      "index": 4
+    },
+    "lights_out/0": {
+      "x": 0,
+      "y": 1248,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "lights_out",
+      "index": 0
+    },
+    "lights_out/1": {
+      "x": 192,
+      "y": 1248,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "lights_out",
+      "index": 1
+    },
+    "lights_out/2": {
+      "x": 384,
+      "y": 1248,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "lights_out",
+      "index": 2
+    },
+    "lights_out/3": {
+      "x": 576,
+      "y": 1248,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "lights_out",
+      "index": 3
+    },
+    "lights_out/4": {
+      "x": 768,
+      "y": 1248,
+      "w": 192,
+      "h": 416,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "sequence": "lights_out",
+      "index": 4
+    }
+  },
+  "notes": {
+    "aspect": "Exact 6:13 portrait aspect ratio (192x416, matching 1170x2535 tabletop-bg.png) at 2px texels. 100% on master_palette, zero RGB-fringe noise.",
+    "draw": "Draw full-bleed cover: scale = Math.max(stageW / 192, stageH / 416) * (1.02 + frac * 0.08); dw = Math.round(192 * scale); dh = Math.round(416 * scale); centered with jitter. Map deathCause === 'LIGHTS_OUT' -> prefix 'lights_out'."
+  }
+}

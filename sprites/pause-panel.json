@@ -1,0 +1,29 @@
+{
+  "name": "SPIN CYCLE v1.3 pause panel (9-slice)",
+  "sheet": "hud",
+  "sheet_image": "sprites/hud-controls-sheet.png",
+  "frame": "ui/pause_panel",
+  "rect": { "x": 608, "y": 1104, "w": 192, "h": 144 },
+  "opaque": true,
+  "nine_slice": {
+    "left": 24,
+    "right": 24,
+    "top": 24,
+    "bottom": 24,
+    "note": "Insets in source pixels. Corners hold the bezel, amber frame corner and screw; edges stretch the steel bezel and amber line; the centre is the dark CRT screen with scanline banding."
+  },
+  "content_insets": {
+    "left": 28,
+    "right": 28,
+    "top": 28,
+    "bottom": 28,
+    "note": "Keep Nora's pause text and Marcus's buttons inside these source-pixel insets (inside the amber frame)."
+  },
+  "recommended_dest_size_css_px": {
+    "iphone": { "w": 300, "h": 360 },
+    "ipad": { "w": 440, "h": 480 },
+    "note": "Centre on the stage. Scale corners by an integer factor where possible (2x on phones, 3x on iPad) and stretch edges/centre; nearest-neighbour only."
+  },
+  "backdrop": { "color": "#050706", "alpha": 0.6, "note": "optional dim over the frozen game behind the panel" },
+  "text": "none baked in; Nora supplies all pause-menu copy"
+}

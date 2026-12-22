@@ -1,0 +1,281 @@
+{
+  "name": "SPIN CYCLE master palette v1",
+  "spec_colors": {
+    "basement_shadow": {
+      "hex": "#0B0E0C",
+      "name": "Deep Basement Shadow",
+      "role": "background void, outlines, chute interior"
+    },
+    "grimy_steel_dark": {
+      "hex": "#2A302C",
+      "name": "Grimy Steel (dark)",
+      "role": "wall cinderblock, panel recesses"
+    },
+    "grimy_steel": {
+      "hex": "#47524C",
+      "name": "Grimy Steel",
+      "role": "tabletop, prop housings"
+    },
+    "rust": {
+      "hex": "#6B2D22",
+      "name": "Oxidized Rust / Stain",
+      "role": "rust patches, fabric stains"
+    },
+    "rust_dark": {
+      "hex": "#3D1510",
+      "name": "Dried Stain (dark)",
+      "role": "deep rust, old stains"
+    },
+    "fluorescent": {
+      "hex": "#C7D6B5",
+      "name": "Sickly Fluorescent Light",
+      "role": "lamp light, chalk guides, highlights"
+    },
+    "amber": {
+      "hex": "#E8A838",
+      "name": "Active CRT Phosphor Amber",
+      "role": "CRT text, active next arrow"
+    },
+    "green": {
+      "hex": "#4ADE80",
+      "name": "Completed Green",
+      "role": "completed arrows, safe feedback"
+    },
+    "red": {
+      "hex": "#E53935",
+      "name": "Threat / Error / Reverse Red",
+      "role": "errors, reverse arrows, strikes, alarms"
+    },
+    "fabric_soiled_white": {
+      "hex": "#C8C2B4",
+      "name": "Soiled Fabric White",
+      "role": "T-shirt, towel base family"
+    },
+    "fabric_faded_blue": {
+      "hex": "#566573",
+      "name": "Faded Fabric Blue",
+      "role": "work shirt / denim family"
+    },
+    "fabric_hospital_green": {
+      "hex": "#6D8275",
+      "name": "Drab Hospital Green",
+      "role": "hospital gown family"
+    },
+    "pending_stencil": {
+      "hex": "#6B6858",
+      "name": "Pending Stencil Neutral",
+      "role": "pending arrows"
+    }
+  },
+  "ramps": {
+    "shadow": [
+      "#050706",
+      "#0B0E0C",
+      "#121614",
+      "#1B201D"
+    ],
+    "steel": [
+      "#1E2320",
+      "#2A302C",
+      "#38403B",
+      "#47524C",
+      "#5C6862",
+      "#73807A",
+      "#8E9B94"
+    ],
+    "rust": [
+      "#24100C",
+      "#3D1510",
+      "#52231B",
+      "#6B2D22",
+      "#8A4232",
+      "#A85A44"
+    ],
+    "light": [
+      "#8A9880",
+      "#A9B99A",
+      "#C7D6B5",
+      "#DCE6CF",
+      "#EEF3E6"
+    ],
+    "amber": [
+      "#6E4A12",
+      "#9C6C1E",
+      "#C48A2A",
+      "#E8A838",
+      "#F2C46A",
+      "#F8DFA2"
+    ],
+    "green": [
+      "#1E5A38",
+      "#2E8A54",
+      "#4ADE80",
+      "#86EBA8",
+      "#C4F6D4"
+    ],
+    "red": [
+      "#5A1210",
+      "#8E1E1C",
+      "#B82A27",
+      "#E53935",
+      "#F06A66",
+      "#F8A09C"
+    ],
+    "fabric_white": [
+      "#4E4A42",
+      "#6E6A60",
+      "#8E8A7E",
+      "#ABA698",
+      "#C8C2B4",
+      "#DCD7CB"
+    ],
+    "fabric_blue": [
+      "#222A31",
+      "#333E48",
+      "#45525E",
+      "#566573",
+      "#6E7D8B",
+      "#8A98A5"
+    ],
+    "fabric_green": [
+      "#2C3630",
+      "#414F47",
+      "#57695E",
+      "#6D8275",
+      "#87998D",
+      "#A3B3A8"
+    ],
+    "denim": [
+      "#141A22",
+      "#1E2732",
+      "#2A3544",
+      "#37465A",
+      "#475A70",
+      "#5C7088"
+    ],
+    "rubber": [
+      "#0E0F0E",
+      "#181A18",
+      "#232623",
+      "#30342F",
+      "#414640",
+      "#565C54"
+    ],
+    "skin": [
+      "#3A322A",
+      "#5A4E42",
+      "#7E6E5C",
+      "#A08E78",
+      "#BCA98E"
+    ],
+    "stencil": [
+      "#3E3C33",
+      "#54513F",
+      "#6B6858",
+      "#84806C",
+      "#9C9882"
+    ],
+    "blood": [
+      "#2A0706",
+      "#48100D",
+      "#6A1714",
+      "#8E221C",
+      "#B0302A"
+    ]
+  },
+  "master_palette": [
+    "#050706",
+    "#0B0E0C",
+    "#121614",
+    "#1B201D",
+    "#1E2320",
+    "#2A302C",
+    "#38403B",
+    "#47524C",
+    "#5C6862",
+    "#73807A",
+    "#8E9B94",
+    "#24100C",
+    "#3D1510",
+    "#52231B",
+    "#6B2D22",
+    "#8A4232",
+    "#A85A44",
+    "#8A9880",
+    "#A9B99A",
+    "#C7D6B5",
+    "#DCE6CF",
+    "#EEF3E6",
+    "#6E4A12",
+    "#9C6C1E",
+    "#C48A2A",
+    "#E8A838",
+    "#F2C46A",
+    "#F8DFA2",
+    "#1E5A38",
+    "#2E8A54",
+    "#4ADE80",
+    "#86EBA8",
+    "#C4F6D4",
+    "#5A1210",
+    "#8E1E1C",
+    "#B82A27",
+    "#E53935",
+    "#F06A66",
+    "#F8A09C",
+    "#4E4A42",
+    "#6E6A60",
+    "#8E8A7E",
+    "#ABA698",
+    "#C8C2B4",
+    "#DCD7CB",
+    "#222A31",
+    "#333E48",
+    "#45525E",
+    "#566573",
+    "#6E7D8B",
+    "#8A98A5",
+    "#2C3630",
+    "#414F47",
+    "#57695E",
+    "#6D8275",
+    "#87998D",
+    "#A3B3A8",
+    "#141A22",
+    "#1E2732",
+    "#2A3544",
+    "#37465A",
+    "#475A70",
+    "#5C7088",
+    "#0E0F0E",
+    "#181A18",
+    "#232623",
+    "#30342F",
+    "#414640",
+    "#565C54",
+    "#3A322A",
+    "#5A4E42",
+    "#7E6E5C",
+    "#A08E78",
+    "#BCA98E",
+    "#3E3C33",
+    "#54513F",
+    "#6B6858",
+    "#84806C",
+    "#9C9882",
+    "#2A0706",
+    "#48100D",
+    "#6A1714",
+    "#8E221C",
+    "#B0302A"
+  ],
+  "dither": {
+    "type": "ordered Bayer 4x4",
+    "strength_range": [
+      6,
+      12
+    ],
+    "texel_downscale": "2x for sprites, 3x for tabletop"
+  },
+  "notes": "All sprites are quantized to master_palette after Bayer dithering. Alpha is binary (0/255) except lighting overlays."
+}

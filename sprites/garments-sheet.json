@@ -1,0 +1,973 @@
+{
+  "image": "garments-sheet.png",
+  "frame_size": [
+    128,
+    128
+  ],
+  "columns": 6,
+  "rows": 9,
+  "column_states": [
+    "unfolded",
+    "fold_1",
+    "fold_2",
+    "fold_3",
+    "folded_crisp",
+    "crumpled_failed"
+  ],
+  "row_garments": [
+    "tshirt",
+    "towel",
+    "work_shirt",
+    "work_pants",
+    "hospital_gown",
+    "apron",
+    "biohazard_rag",
+    "security_uniform",
+    "lab_coat"
+  ],
+  "garments": {
+    "tshirt": {
+      "name": "Grimy T-Shirt",
+      "fold_steps": 3,
+      "reject_only": false,
+      "narrative_relic": false,
+      "category": "foldable",
+      "note": "3-step fold; unused intermediate fold states may be skipped"
+    },
+    "towel": {
+      "name": "Industrial Towel",
+      "fold_steps": 3,
+      "reject_only": false,
+      "narrative_relic": false,
+      "category": "foldable",
+      "note": "3-step fold; unused intermediate fold states may be skipped"
+    },
+    "work_shirt": {
+      "name": "Stained Work Shirt",
+      "fold_steps": 4,
+      "reject_only": false,
+      "narrative_relic": false,
+      "category": "foldable",
+      "note": "4-step fold; unused intermediate fold states may be skipped"
+    },
+    "work_pants": {
+      "name": "Heavy Work Pants",
+      "fold_steps": 4,
+      "reject_only": false,
+      "narrative_relic": false,
+      "category": "foldable",
+      "note": "4-step fold; unused intermediate fold states may be skipped"
+    },
+    "hospital_gown": {
+      "name": "Numbered Hospital Gown",
+      "fold_steps": 4,
+      "reject_only": true,
+      "narrative_relic": true,
+      "category": "narrative_relic",
+      "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota. Narrative Relic; fold states are mistake-feedback only if a player tries to fold it."
+    },
+    "apron": {
+      "name": "Blood-Speckled Factory/Butcher Apron",
+      "fold_steps": 5,
+      "reject_only": true,
+      "narrative_relic": true,
+      "category": "narrative_relic",
+      "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota. Narrative Relic; fold states are mistake-feedback only if a player tries to fold it."
+    },
+    "biohazard_rag": {
+      "name": "Contaminated / Biohazard Rag",
+      "fold_steps": 0,
+      "reject_only": true,
+      "narrative_relic": false,
+      "category": "contaminated",
+      "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota."
+    },
+    "security_uniform": {
+      "name": "Torn Security Uniform",
+      "fold_steps": 4,
+      "reject_only": true,
+      "narrative_relic": true,
+      "category": "narrative_relic",
+      "note": "REJECT-ONLY: swipe down-off-table / off-left within 2.5s. Never fold (+1 Strike). Excluded from quota. Narrative Relic; fold states are mistake-feedback only if a player tries to fold it."
+    }
+  },
+  "reject_only_garments": [
+    "hospital_gown",
+    "apron",
+    "biohazard_rag",
+    "security_uniform",
+    "lab_coat"
+  ],
+  "narrative_relics": [
+    "hospital_gown",
+    "apron",
+    "security_uniform",
+    "lab_coat"
+  ],
+  "reject_tell": "Red evidence/biohazard snag tag (barbed wire, top-right) on every state of each reject-only item.",
+  "spec_version": "1.1",
+  "state_mapping_note": "3-step garments: unfolded->fold_1->fold_2->folded_crisp (fold_3 optional anticipation). 4-step: unfolded->fold_1->fold_2->fold_3->folded_crisp. 5-step apron: reuse fold_3 with a 2nd held frame or play fold_3 twice; folded_crisp is final.",
+  "animations": {
+    "tshirt_fold": {
+      "frames": [
+        "tshirt/unfolded",
+        "tshirt/fold_1",
+        "tshirt/fold_2",
+        "tshirt/fold_3",
+        "tshirt/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "towel_fold": {
+      "frames": [
+        "towel/unfolded",
+        "towel/fold_1",
+        "towel/fold_2",
+        "towel/fold_3",
+        "towel/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "work_shirt_fold": {
+      "frames": [
+        "work_shirt/unfolded",
+        "work_shirt/fold_1",
+        "work_shirt/fold_2",
+        "work_shirt/fold_3",
+        "work_shirt/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "work_pants_fold": {
+      "frames": [
+        "work_pants/unfolded",
+        "work_pants/fold_1",
+        "work_pants/fold_2",
+        "work_pants/fold_3",
+        "work_pants/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "hospital_gown_fold": {
+      "frames": [
+        "hospital_gown/unfolded",
+        "hospital_gown/fold_1",
+        "hospital_gown/fold_2",
+        "hospital_gown/fold_3",
+        "hospital_gown/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "apron_fold": {
+      "frames": [
+        "apron/unfolded",
+        "apron/fold_1",
+        "apron/fold_2",
+        "apron/fold_3",
+        "apron/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "biohazard_rag_fold": {
+      "frames": [
+        "biohazard_rag/unfolded",
+        "biohazard_rag/fold_1",
+        "biohazard_rag/fold_2",
+        "biohazard_rag/fold_3",
+        "biohazard_rag/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "security_uniform_fold": {
+      "frames": [
+        "security_uniform/unfolded",
+        "security_uniform/fold_1",
+        "security_uniform/fold_2",
+        "security_uniform/fold_3",
+        "security_uniform/folded_crisp"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "tshirt_fail": {
+      "frames": [
+        "tshirt/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "towel_fail": {
+      "frames": [
+        "towel/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "work_shirt_fail": {
+      "frames": [
+        "work_shirt/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "work_pants_fail": {
+      "frames": [
+        "work_pants/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "hospital_gown_fail": {
+      "frames": [
+        "hospital_gown/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "apron_fail": {
+      "frames": [
+        "apron/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "biohazard_rag_fail": {
+      "frames": [
+        "biohazard_rag/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "security_uniform_fail": {
+      "frames": [
+        "security_uniform/crumpled_failed"
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "biohazard_rag_pulse": {
+      "frames": [
+        "biohazard_rag/unfolded",
+        "biohazard_rag/fold_1"
+      ],
+      "fps": 3,
+      "loop": true,
+      "note": "alternate + engine tint pulse to suggest pulsing stain"
+    }
+  },
+  "frames": {
+    "tshirt/unfolded": {
+      "x": 0,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "tshirt",
+      "state": "unfolded",
+      "fold_steps": 3
+    },
+    "tshirt/fold_1": {
+      "x": 128,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "tshirt",
+      "state": "fold_1",
+      "fold_steps": 3
+    },
+    "tshirt/fold_2": {
+      "x": 256,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "tshirt",
+      "state": "fold_2",
+      "fold_steps": 3
+    },
+    "tshirt/fold_3": {
+      "x": 384,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "tshirt",
+      "state": "fold_3",
+      "fold_steps": 3
+    },
+    "tshirt/folded_crisp": {
+      "x": 512,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "tshirt",
+      "state": "folded_crisp",
+      "fold_steps": 3
+    },
+    "tshirt/crumpled_failed": {
+      "x": 640,
+      "y": 0,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "tshirt",
+      "state": "crumpled_failed",
+      "fold_steps": 3
+    },
+    "towel/unfolded": {
+      "x": 0,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "towel",
+      "state": "unfolded",
+      "fold_steps": 3
+    },
+    "towel/fold_1": {
+      "x": 128,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "towel",
+      "state": "fold_1",
+      "fold_steps": 3
+    },
+    "towel/fold_2": {
+      "x": 256,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "towel",
+      "state": "fold_2",
+      "fold_steps": 3
+    },
+    "towel/fold_3": {
+      "x": 384,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "towel",
+      "state": "fold_3",
+      "fold_steps": 3
+    },
+    "towel/folded_crisp": {
+      "x": 512,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "towel",
+      "state": "folded_crisp",
+      "fold_steps": 3
+    },
+    "towel/crumpled_failed": {
+      "x": 640,
+      "y": 128,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "towel",
+      "state": "crumpled_failed",
+      "fold_steps": 3
+    },
+    "work_shirt/unfolded": {
+      "x": 0,
+      "y": 256,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_shirt",
+      "state": "unfolded",
+      "fold_steps": 4
+    },
+    "work_shirt/fold_1": {
+      "x": 128,
+      "y": 256,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_shirt",
+      "state": "fold_1",
+      "fold_steps": 4
+    },
+    "work_shirt/fold_2": {
+      "x": 256,
+      "y": 256,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_shirt",
+      "state": "fold_2",
+      "fold_steps": 4
+    },
+    "work_shirt/fold_3": {
+      "x": 384,
+      "y": 256,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_shirt",
+      "state": "fold_3",
+      "fold_steps": 4
+    },
+    "work_shirt/folded_crisp": {
+      "x": 512,
+      "y": 256,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_shirt",
+      "state": "folded_crisp",
+      "fold_steps": 4
+    },
+    "work_shirt/crumpled_failed": {
+      "x": 640,
+      "y": 256,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_shirt",
+      "state": "crumpled_failed",
+      "fold_steps": 4
+    },
+    "work_pants/unfolded": {
+      "x": 0,
+      "y": 384,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_pants",
+      "state": "unfolded",
+      "fold_steps": 4
+    },
+    "work_pants/fold_1": {
+      "x": 128,
+      "y": 384,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_pants",
+      "state": "fold_1",
+      "fold_steps": 4
+    },
+    "work_pants/fold_2": {
+      "x": 256,
+      "y": 384,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_pants",
+      "state": "fold_2",
+      "fold_steps": 4
+    },
+    "work_pants/fold_3": {
+      "x": 384,
+      "y": 384,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_pants",
+      "state": "fold_3",
+      "fold_steps": 4
+    },
+    "work_pants/folded_crisp": {
+      "x": 512,
+      "y": 384,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_pants",
+      "state": "folded_crisp",
+      "fold_steps": 4
+    },
+    "work_pants/crumpled_failed": {
+      "x": 640,
+      "y": 384,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "work_pants",
+      "state": "crumpled_failed",
+      "fold_steps": 4
+    },
+    "hospital_gown/unfolded": {
+      "x": 0,
+      "y": 512,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "hospital_gown",
+      "state": "unfolded",
+      "fold_steps": 4
+    },
+    "hospital_gown/fold_1": {
+      "x": 128,
+      "y": 512,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "hospital_gown",
+      "state": "fold_1",
+      "fold_steps": 4
+    },
+    "hospital_gown/fold_2": {
+      "x": 256,
+      "y": 512,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "hospital_gown",
+      "state": "fold_2",
+      "fold_steps": 4
+    },
+    "hospital_gown/fold_3": {
+      "x": 384,
+      "y": 512,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "hospital_gown",
+      "state": "fold_3",
+      "fold_steps": 4
+    },
+    "hospital_gown/folded_crisp": {
+      "x": 512,
+      "y": 512,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "hospital_gown",
+      "state": "folded_crisp",
+      "fold_steps": 4
+    },
+    "hospital_gown/crumpled_failed": {
+      "x": 640,
+      "y": 512,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "hospital_gown",
+      "state": "crumpled_failed",
+      "fold_steps": 4
+    },
+    "apron/unfolded": {
+      "x": 0,
+      "y": 640,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "apron",
+      "state": "unfolded",
+      "fold_steps": 5
+    },
+    "apron/fold_1": {
+      "x": 128,
+      "y": 640,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "apron",
+      "state": "fold_1",
+      "fold_steps": 5
+    },
+    "apron/fold_2": {
+      "x": 256,
+      "y": 640,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "apron",
+      "state": "fold_2",
+      "fold_steps": 5
+    },
+    "apron/fold_3": {
+      "x": 384,
+      "y": 640,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "apron",
+      "state": "fold_3",
+      "fold_steps": 5
+    },
+    "apron/folded_crisp": {
+      "x": 512,
+      "y": 640,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "apron",
+      "state": "folded_crisp",
+      "fold_steps": 5
+    },
+    "apron/crumpled_failed": {
+      "x": 640,
+      "y": 640,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "apron",
+      "state": "crumpled_failed",
+      "fold_steps": 5
+    },
+    "biohazard_rag/unfolded": {
+      "x": 0,
+      "y": 768,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "biohazard_rag",
+      "state": "unfolded",
+      "fold_steps": 0
+    },
+    "biohazard_rag/fold_1": {
+      "x": 128,
+      "y": 768,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "biohazard_rag",
+      "state": "fold_1",
+      "fold_steps": 0
+    },
+    "biohazard_rag/fold_2": {
+      "x": 256,
+      "y": 768,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "biohazard_rag",
+      "state": "fold_2",
+      "fold_steps": 0
+    },
+    "biohazard_rag/fold_3": {
+      "x": 384,
+      "y": 768,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "biohazard_rag",
+      "state": "fold_3",
+      "fold_steps": 0
+    },
+    "biohazard_rag/folded_crisp": {
+      "x": 512,
+      "y": 768,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "biohazard_rag",
+      "state": "folded_crisp",
+      "fold_steps": 0
+    },
+    "biohazard_rag/crumpled_failed": {
+      "x": 640,
+      "y": 768,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "biohazard_rag",
+      "state": "crumpled_failed",
+      "fold_steps": 0
+    },
+    "security_uniform/unfolded": {
+      "x": 0,
+      "y": 896,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "security_uniform",
+      "state": "unfolded",
+      "fold_steps": 4
+    },
+    "security_uniform/fold_1": {
+      "x": 128,
+      "y": 896,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "security_uniform",
+      "state": "fold_1",
+      "fold_steps": 4
+    },
+    "security_uniform/fold_2": {
+      "x": 256,
+      "y": 896,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "security_uniform",
+      "state": "fold_2",
+      "fold_steps": 4
+    },
+    "security_uniform/fold_3": {
+      "x": 384,
+      "y": 896,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "security_uniform",
+      "state": "fold_3",
+      "fold_steps": 4
+    },
+    "security_uniform/folded_crisp": {
+      "x": 512,
+      "y": 896,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "security_uniform",
+      "state": "folded_crisp",
+      "fold_steps": 4
+    },
+    "security_uniform/crumpled_failed": {
+      "x": 640,
+      "y": 896,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "security_uniform",
+      "state": "crumpled_failed",
+      "fold_steps": 4
+    },
+    "lab_coat/unfolded": {
+      "x": 0,
+      "y": 1024,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "lab_coat",
+      "state": "unfolded",
+      "fold_steps": 4
+    },
+    "lab_coat/fold_1": {
+      "x": 128,
+      "y": 1024,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "lab_coat",
+      "state": "fold_1",
+      "fold_steps": 4
+    },
+    "lab_coat/fold_2": {
+      "x": 256,
+      "y": 1024,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "lab_coat",
+      "state": "fold_2",
+      "fold_steps": 4
+    },
+    "lab_coat/fold_3": {
+      "x": 384,
+      "y": 1024,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "lab_coat",
+      "state": "fold_3",
+      "fold_steps": 4
+    },
+    "lab_coat/folded_crisp": {
+      "x": 512,
+      "y": 1024,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "lab_coat",
+      "state": "folded_crisp",
+      "fold_steps": 4
+    },
+    "lab_coat/crumpled_failed": {
+      "x": 640,
+      "y": 1024,
+      "w": 128,
+      "h": 128,
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "garment": "lab_coat",
+      "state": "crumpled_failed",
+      "fold_steps": 4
+    }
+  },
+  "size": [
+    768,
+    1152
+  ]
+}
